@@ -1,6 +1,6 @@
 ---
 title: Where ATRS's $50 million went
-description: The sources and evidence boundaries behind where ATRS's $50 million went.
+description: Bank records and Reams reports show ATRS’s $50 million settled January 2, $9.9 million bought one Israel Bond in February, and the rest sat in U.S. Treasuries and cash in July.
 permalink: /findings/oversight-gap/
 template: article
 sourceIds:
@@ -14,21 +14,20 @@ reviewedAt: '2026-09-15'
 updatedAt: '2026-09-15'
 ---
 
+Earlier disclosures stopped at ATRS’s December 29, 2025 Board email mentioning a $50 million transfer to Reams. September 2026 FOIA records finally showed where every dollar of that $50 million actually landed.
 
-The September production answers a question this site previously left open: what followed the ATRS manager-account transfer.
+## The cash moved on January 2, 2026
 
-## Funding is now verified
+Although an internal Board liquidity notice went out on December 29, 2025, State Street bank records confirm the **$50 million transfer settled on January 2, 2026**. [Completed funding record, p. 3](/documents/records/atrs-completed-funding/).
 
-A December 29 notice described funding. The completed bank record dates the $50 million transfer to **January 2, 2026**. [Completed funding, p. 3](/documents/records/atrs-completed-funding/).
+## One $9.9 million bond—inside the $50 million
 
-## The account bought a mix of assets
+Reams canceled an initial $9.9 million Israel Bond issuance at 4.86%, then executed and settled a replacement **$9.9 million par 5-year bond on February 17, 2026** (4.93%, due February 1, 2031). By July 31, the Reams separate account held **$50,446,757.95** total: $38.59 million in U.S. Treasuries, $9.94 million in that single Israel Bond (including accrued interest), and $1.92 million in cash. [Trade record, row 2](/documents/records/atrs-completed-purchase/) · [Cancellation](/documents/records/atrs-cancellation/) · [July holdings](/documents/records/atrs-july-holdings/).
 
-The completed Israel Bond purchase was **$9.9 million on February 17**. The first issuance was canceled and replaced. July reporting shows the same security alongside U.S. Treasuries and cash, with a total account value of $50,446,757.95 including accrued income. [Trade row 2](/documents/records/atrs-completed-purchase/) · [Cancellation](/documents/records/atrs-cancellation/) · [July rows 7, 9 and 12](/documents/records/atrs-july-holdings/).
+Because the $9.9 million bond was purchased *using* the $50 million account, adding them together would double-count the same money—and the account wasn’t 100% Israel Bonds on day one.
 
-The $50 million funding is not a $50 million Israel Bonds holding. Adding the $9.9 million bond to the full funding would double count it.
+## What’s still unanswered
 
-## What remains open
+Seeing the trade tickets and July holdings settles *where* the money went. It still doesn’t supply the written financial case for *why* ATRS committed up to $50 million to non-tradable foreign sovereign debt—especially given Reams’s plan to keep adding up to $10 million a year while Aon’s June 2025 memo expressly declined to recommend Israel Bonds. [Aon memo, pp. 149–150](/documents/records/atrs-aon-memo/) · [Reams Q2 report](/documents/records/atrs-q2-report/).
 
-The records now provide security-level transactions, holdings and manager reporting. The remaining question concerns the decision-specific merits analysis behind the sovereign exposure. Manager implementation reporting and independent credit advice have different purposes. [Aon's scope, pp. 149–150](/documents/records/atrs-aon-memo/) · [Q2 manager reporting](/documents/records/atrs-q2-report/).
-
-[Read the full ATRS dossier](/evidence/atrs/) · [See the correction log](/corrections/).
+[Read the full ATRS dossier](/evidence/atrs/) · [See our corrections log](/corrections/).

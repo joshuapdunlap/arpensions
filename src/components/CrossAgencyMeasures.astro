@@ -4,14 +4,14 @@ import SourceNote from './SourceNote.astro';
 const sourceIds=[...new Set([...directMeasure.sourceIds,...mixedMeasure.sourceIds])];
 ---
 <section class="composition" aria-labelledby="cross-agency-measures">
-  <span class="eyebrow">Background measures across institutions</span>
-  <h2 id="cross-agency-measures">Different measures answer different questions.</h2>
-  <p>These figures combine Treasury and pension records. They describe a broader set of institutions than the proposed pension law would cover.</p>
+  <span class="eyebrow">Cross-agency background figures</span>
+  <h2 id="cross-agency-measures">Why we don’t headline one combined statewide total</h2>
+  <p>The figures below combine State Treasury and pension records from different dates. We keep them in this background note—outside the pension bill’s scope—so reporters and readers can see how earlier statewide estimates were built.</p>
   <details class="transcript">
-    <summary>How the $84.9 million and $125 million measures work</summary>
-    <p><strong>{money(directMeasure.amount)}: {directMeasure.label}.</strong> This adds Treasury’s conditional $50 million residual estimate, APERS’s September 7, 2026 reported positions of $25 million, and ATRS’s February 17, 2026 purchase of $9.9 million.</p>
-    <p style="margin-top:18px"><strong>{money(mixedMeasure.amount)}: {mixedMeasure.label}.</strong> This substitutes ATRS’s full $50 million manager funding, completed January 2, 2026, for its underlying bond. The funding includes the bond and other account assets, so this is not a securities holdings total.</p>
-    <p style="margin-top:18px">Both assume that a projected $5 million Treasury maturity reduced a June 2025 $55 million balance, with no other changes. The projection does not establish proceeds received or a later holdings balance. Both combine different record dates; neither is a confirmed lower bound. Neither includes Treasury’s additional $10 million processing instruction. Neither establishes current same-day holdings.</p>
+    <summary>How the $84.9 million and $125 million background figures break down</summary>
+    <p><strong>{money(directMeasure.amount)} ({directMeasure.label}):</strong> Combines Treasury’s conditional $50 million estimate, APERS’s September 7 holdings ($25 million), and ATRS’s February 17 bond purchase ($9.9 million).</p>
+    <p style="margin-top:18px"><strong>{money(mixedMeasure.amount)} ({mixedMeasure.label}):</strong> Substitutes ATRS’s full $50 million Reams account transfer (Jan. 2, 2026) for the $9.9 million bond inside it—so it mixes cash/Treasuries with bonds and isn’t a pure holdings total.</p>
+    <p style="margin-top:18px">Both calculations assume Treasury’s projected $5 million February maturity came off its June 2025 $55 million balance with no other trades, exclude Treasury’s February 17 “Processing By Bank” $10 million payment, and combine records from different dates. Neither is a confirmed same-day total.</p>
     <SourceNote ids={sourceIds}/>
   </details>
 </section>

@@ -1,6 +1,6 @@
 ---
 title: A briefing for Arkansas legislators
-description: A proposal for the 2027 session to make the financial reasoning behind covered pension investments public.
+description: A prospective, issuer-neutral transparency bill for the 2027 session enforcing written financial records before pension systems buy non-tradable sovereign debt.
 permalink: /legislators/
 template: policy
 sourceIds:
@@ -13,57 +13,54 @@ reviewedAt: '2026-09-17'
 updatedAt: '2026-09-17'
 ---
 
-## The proposed decision record
+## The core idea
 
-The five safeguards in the briefing above would apply to covered pension investments in **non-tradable sovereign debt**. The analysis would come before the binding commitment; publication would follow within 30 calendar days of it.
+Arkansas already has a strong pecuniary-only fiduciary rule in Act 498 of 2023 (Ark. Code § 24-2-804). The **Pension Investment Integrity Act** simply makes sure retirement boards document that pecuniary case *before* committing member funds to **non-tradable sovereign debt**—and post the record within 30 calendar days.
 
-## Why the records make the case
+## Why the 2025–2026 records point to a gap
 
-APERS reported $25 million in two positions on September 7. ATRS's $50 million manager funding completed January 2, and the account bought a $9.9 million Israel Bond on February 17. Members should be able to see the financial reasoning behind these decisions. [APERS custody, p. 1](/documents/records/apers-september-holdings/) · [ATRS funding, p. 3](/documents/records/atrs-completed-funding/) · [ATRS trade, row 2](/documents/records/atrs-completed-purchase/).
+Public records from APERS and ATRS do not show any loss to member benefits, and this bill is not about banning Israel Bonds or forcing divestment. What the records do show is a clear procedural gap when retirement systems buy foreign sovereign debt that lacks an ordinary secondary market:
 
-Aon supplied substantive advice about selecting a manager and carrying out the investment. The reform asks for a clear, purchase-specific explanation of credit risk, alternatives and liquidity alongside that advice. [Aon memo, pp. 149–150](/documents/records/atrs-aon-memo/).
+- **APERS** held $25 million across two Israel Bonds as of September 7, 2026, after its chief investment officer confirmed internally in February that neither staff nor investment consultants had prepared written analysis for the Board—and APERS confirmed in September that it held no written analysis or consultant recommendations for the second bond either. [APERS custody report, p. 1](/documents/records/apers-september-holdings/).
+- **ATRS** transferred $50 million to a Reams Asset Management separate account on January 2, 2026, which purchased a $9.9 million 5-year Israel Bond on February 17. Consultant Aon supplied substantive advice on picking Reams over BlackRock and flagged limited marketability, but explicitly wrote on page 150 that its memo was *“not a recommendation to invest or not invest in Israel Bonds.”* [ATRS funding, p. 3](/documents/records/atrs-completed-funding/) · [ATRS trade, row 2](/documents/records/atrs-completed-purchase/) · [Aon memo, pp. 149–150](/documents/records/atrs-aon-memo/).
 
-## Who the Act would cover
+## Scope: narrow, prospective, and issuer-neutral
 
-The proposal would apply to future covered investments by Arkansas pension systems, including ATRS, APERS, ASHERS, ASPRS, AJRS and LOPFI. It focuses on government debt without an ordinary market exit. The same financial standards would apply regardless of the issuer. State Treasury investments are outside this pension proposal.
+The Act covers future commitments to non-tradable sovereign debt across six Arkansas public retirement systems: **ATRS, APERS, ASHERS, ASPRS, AJRS, and LOPFI**. It applies the exact same documentation rules regardless of which government issues the debt. It leaves Act 498 and Ark. Code §§ 24-4-213 / 24-7-105 untouched, imposes no investment bans or divestment mandates, and **explicitly excludes the Arkansas State Treasury**.
 
-Trustees would set investment policy and oversee managers working within approved limits. The pension system would make the financial record public.
+Trustees keep full authority to set policy and delegate trades to outside managers within approved limits; the pension system simply publishes the financial record behind covered purchases.
 
-## Outside managers and shared funds
+## Outside managers, shared pools, and external funds
 
-| How the money is invested | What members should be able to see |
+| How the money is invested | What gets documented and posted |
 |---|---|
-| The board buys directly | The analysis and the authorized decision-maker's financial approval. |
-| A manager buys for the pension system | A record for each covered purchase, showing it fits the board's approved limits. |
-| Pension systems share an account they control | One shared analysis, with each system's share, financial finding and responsible official identified. |
-| The system joins an outside fund it does not control | Why joining the fund serves members, what reporting it can obtain, and regular updates on known covered investments. |
+| Board buys directly | Written pre-purchase analysis and the authorized official’s financial approval. |
+| Outside manager buys for the system | A purchase record confirming each covered bond fits Board-approved limits and meets the financial checks. |
+| Pension systems share a controlled account | One shared analysis naming each system’s dollar share, financial finding, and approving official. |
+| System joins an outside fund it doesn’t control | Why joining the fund serves members, available reporting rights, and periodic updates on known covered holdings. |
 
-Funds created mainly to hold covered debt and accounts the system controls within a fund would still need records for the underlying investments. [See the examples](/the-act/how-it-works/).
+Dedicated funds created primarily to hold covered sovereign debt—or custom accounts a system controls inside a fund—remain covered at the security level. [Read concrete examples](/the-act/how-it-works/).
 
-## Responsibility and timing
+## Authorship, timing, and redactions
 
-Investment staff, an adviser or the manager could prepare the work. The record would name its author and approving authority and disclose relevant conflicts. Initial manager instructions, new issuers and significant changes would receive review independent of the issuer and seller.
+Staff, an investment consultant, or an outside manager may prepare the written record, naming its author, approving authority, and any relevant conflicts. Initial manager mandates, new sovereign issuers, and major renewals require review independent of the issuer and seller.
 
-The analysis must come **before the binding commitment**: the order or agreement committing the system to the investment. Publication would follow within **30 calendar days of that commitment**, with settlement and any cancellation clearly identified. Transferring money to a manager would not count as the underlying bond purchase.
+Analysis must precede the **binding commitment** (the order or agreement committing funds), with public posting within **30 calendar days** showing settlement or cancellation separately. Funding an outside manager’s account does not satisfy security-level review. Any legally confidential terms can be narrowly redacted with a written explanation.
 
-The public record would explain the amount, date, risks, alternatives, access to the money and financial judgment. Any legally required redactions would be narrow and explained.
+For repeat purchases or renewals, systems can reuse baseline research while updating current yields, credit conditions, alternatives, and total exposure.
 
-New purchases and renewals would need current terms and an updated assessment of risks, alternatives and the system's overall exposure. Existing research could be reused. Shared pools would identify each plan's allocation and financial finding.
+## Accountability and fiscal footprint
 
-## Accountability and costs
+Each system would designate a compliance official, maintain a public list of any late or missing records, and respond to complaints. Late filings can be cured; a purchase made without prior analysis triggers a truthful failure report, Board corrective action, and audit oversight rather than retroactive paperwork.
 
-Each system would name an official responsible for publication, list missing or late records and respond to complaints. A late posting could be corrected. Missing pre-purchase analysis would require a truthful report and corrective action; a later memo cannot recreate earlier review.
-
-Manager contracts would require timely records and cooperation with oversight. Audits would check whether the required work occurred, with stronger responses to repeated or serious failures. A paperwork delay would not automatically force the sale of an investment.
-
-Standard forms, shared research and existing advisers would limit duplicate work. Staff time, manager information, publication and oversight still have costs. Legal and fiscal review will shape the final bill, including remedies and transition for existing agreements.
+**A late or missing filing would never force asset liquidation.** Standard templates, existing consultants, and shared research keep compliance overhead modest; formal BLR legal and actuarial review will refine transition provisions and costs during drafting.
 
 ## Legislative calendar
 
-The official calendar lists **November 16, 2026** for prefiling, **January 11, 2027** for convening and **January 25, 2027** as the ordinary retirement-legislation filing deadline. The calendar notes possible deadline extension if both chambers recess more than four days and a three-fourths vote of each chamber's full membership for later introduction. [Bureau of Legislative Research calendar, pp. 1–3](https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2Fassembly%2F2027%2FDocuments%2FSession_Important_Dates_2027.pdf), verified September 16, 2026.
+The Bureau of Legislative Research’s official 2027 calendar lists **November 16, 2026** for prefiling, **January 11, 2027** for convening, and **January 25, 2027** as the ordinary filing deadline for public retirement bills (subject to extension if both chambers recess more than four calendar days, or later introduction by a three-fourths vote of each chamber’s full membership). [BLR 2027 Session Important Dates, pp. 1–3](https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2Fassembly%2F2027%2FDocuments%2FSession_Important_Dates_2027.pdf), verified September 16, 2026.
 
 ## Legislative ask
 
-Help bring this proposal to the 2027 session. Request a briefing, review the evidence and consider sponsorship.
+We are looking for a 2027 sponsor and co-sponsors—especially members of the Joint Committee on Public Retirement and Social Security Programs—willing to review the records and help refine bill language ahead of January 25.
 
-[Request a briefing](mailto:info@arpensions.org?subject=Pension%20Investment%20Integrity%20Act%20briefing) · [Print the one-page brief](/legislators/one-page/) · [Explore the evidence](/evidence/).
+[Request a briefing](mailto:info@arpensions.org?subject=Pension%20Investment%20Integrity%20Act%20briefing) · [Printable one-page brief](/legislators/one-page/) · [Review the evidence](/evidence/).

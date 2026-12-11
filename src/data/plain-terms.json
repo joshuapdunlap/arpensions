@@ -2,85 +2,85 @@
   "/the-issue/": [
     {
       "label": "What happened",
-      "text": "APERS reported $25 million in Israel Bond positions on September 7, 2026. An ATRS manager account bought a $9.9 million Israel Bond on February 17, 2026, inside $50 million ATRS had transferred to it."
+      "text": "As of September 7, 2026, APERS held $25 million in two Israel Bonds. On January 2, 2026, ATRS funded a $50 million Reams manager account, which bought a $9.9 million Israel Bond on February 17."
     },
     {
-      "label": "What it means for members",
-      "text": "Members should be able to read the financial reasoning behind each decision: the repayment risk, the alternatives, access to the money and why it serves them."
+      "label": "Why it’s a problem",
+      "text": "These bonds can’t be resold on an open market, yet APERS’s chief investment officer confirmed neither staff nor consultants prepared written analysis for the Board, and ATRS’s consultant expressly declined to recommend Israel Bonds."
     },
     {
-      "label": "What it does not mean",
-      "text": "These records do not establish a loss to any member's benefit or require changes to individual retirement choices."
+      "label": "What we aren’t claiming",
+      "text": "The records do not show a loss to retiree benefits, and we aren’t asking anyone to change personal retirement plans."
     }
   ],
   "/evidence/": [
     {
-      "label": "What the records show",
-      "text": "What APERS held on September 7, 2026, and what ATRS's manager bought on February 17, 2026, each from a dated record you can open."
+      "label": "What’s documented",
+      "text": "Two APERS Israel Bonds totaling $25 million (as of Sept. 7, 2026) and one $9.9 million ATRS bond bought Feb. 17, 2026 inside a $50 million manager account."
     },
     {
-      "label": "How to read the figures",
-      "text": "The amounts come from different dates and cannot be added. ATRS's $9.9 million bond is part of its $50 million manager account, not on top of it."
+      "label": "Keep the numbers straight",
+      "text": "ATRS’s $9.9 million bond sits inside its $50 million Reams account—not on top of it—and APERS and ATRS figures come from different dates, so don’t add them into a single same-day total."
     },
     {
-      "label": "What remains open",
-      "text": "Aon gave ATRS substantive advice on choosing a manager and carrying out the investment. The open question is which decision-specific financial analysis trustees relied on, and where members can read it."
+      "label": "The open question",
+      "text": "APERS produced no written analysis at all, and ATRS’s consultant memo only covered hiring a manager. Where is the written financial case for buying the bonds themselves?"
     }
   ],
   "/evidence/apers/": [
     {
-      "label": "What happened",
-      "text": "APERS custody reporting shows two Israel Bond positions totaling $25 million par, the bonds' face amount, on September 7, 2026."
+      "label": "What APERS holds",
+      "text": "A September 7, 2026 preliminary custody report shows two Israel Bonds totaling $25 million face value ($15 million due 2027, $10 million due 2028)."
     },
     {
-      "label": "What it means for members",
-      "text": "How that amount is split among the systems APERS administers is unresolved, so it is not an individual member allocation."
+      "label": "What’s still unclear",
+      "text": "Because APERS administers several pooled plans, the records don’t say how that $25 million is split across plans."
     },
     {
-      "label": "What remains open",
-      "text": "The reviewed records do not identify an independent consultant credit memo tied to either purchase. That describes what was produced, not proof that nothing else exists."
+      "label": "The missing analysis",
+      "text": "In February 2026, APERS’s chief investment officer wrote that neither staff nor consultants prepared anything for the Board—and in September, APERS confirmed it had no written analysis or consultant recommendations for the second bond either."
     }
   ],
   "/evidence/atrs/": [
     {
-      "label": "What happened",
-      "text": "ATRS transferred $50 million to a Reams manager account on January 2, 2026. That account bought one $9.9 million Israel Bond on February 17, 2026."
+      "label": "What ATRS did",
+      "text": "ATRS moved $50 million into a Reams Asset Management account on January 2, 2026. Reams bought one $9.9 million 5-year Israel Bond on February 17."
     },
     {
-      "label": "How to read the figures",
-      "text": "The bond is part of the $50 million, not in addition to it. In July the rest of the account was U.S. Treasuries and cash."
+      "label": "Where the rest sits",
+      "text": "As of July 31, 2026, the other ~$40.5 million in the Reams account sat in U.S. Treasuries and cash, lined up for future purchases under Reams’s $10 million-per-year cap."
     },
     {
-      "label": "What remains open",
-      "text": "Aon advised on choosing the manager but said its memo was not a recommendation to invest in Israel Bonds. The open question is the decision-specific financial case trustees relied on."
+      "label": "The missing piece",
+      "text": "Consultant Aon recommended Reams to manage the account, but explicitly wrote that its memo was not a recommendation to invest in Israel Bonds."
     }
   ],
   "/educators/": [
     {
-      "label": "What happened",
-      "text": "ATRS moved $50 million to an outside manager account on January 2, 2026. That account bought a $9.9 million Israel Bond on February 17, 2026."
+      "label": "What happened with ATRS",
+      "text": "ATRS transferred $50 million to an outside manager (Reams) on January 2, 2026, and Reams bought a $9.9 million 5-year Israel Bond on February 17."
     },
     {
-      "label": "What it means for you",
-      "text": "You can ask where members can read the written financial case for that decision."
+      "label": "What you can ask",
+      "text": "Ask ATRS trustees and your legislators where teachers can read the written financial case for buying Israel Bonds instead of liquid Treasuries or corporate bonds."
     },
     {
-      "label": "What it does not mean",
-      "text": "These records do not establish a loss to your benefit or require changes to your individual retirement choices."
+      "label": "Your pension benefit",
+      "text": "ATRS is a defined-benefit plan, and these records do not show any loss to your retirement benefit."
     }
   ],
   "/public-employees/": [
     {
-      "label": "What happened",
-      "text": "APERS custody reporting lists $25 million par in two Israel Bond positions as of September 7, 2026."
+      "label": "What happened with APERS",
+      "text": "APERS held $25 million in two Israel Bonds as of September 7, 2026—and its chief investment officer confirmed in writing that neither staff nor consultants prepared written analysis for the Board."
     },
     {
-      "label": "What it means for you",
-      "text": "It is not an individual member allocation. You can ask where members can read the financial case for these positions."
+      "label": "What you can ask",
+      "text": "Ask APERS trustees and your legislators to back a simple rule requiring boards to write down and post their financial reasoning before buying non-tradable sovereign debt."
     },
     {
-      "label": "What it does not mean",
-      "text": "These records do not establish a loss to your benefit or require changes to your individual retirement choices."
+      "label": "Your pension benefit",
+      "text": "APERS is a defined-benefit plan, and these records do not show any loss to your retirement benefit."
     }
   ]
 }

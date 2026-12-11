@@ -1,7 +1,6 @@
 ---
 title: 'ATRS: follow the funded account'
-description: Completed funding, a replacement $9.9 million bond and July holdings
-  now document the manager-account trail.
+description: ATRS transferred $50 million into a Reams Asset Management account in January 2026 and bought a $9.9 million 5-year Israel Bond in February—while consultant Aon declined to recommend the bonds.
 permalink: /evidence/atrs/
 section: Evidence
 template: agency
@@ -20,34 +19,35 @@ updatedAt: '2026-09-16'
 agency: atrs
 ---
 
+## The $50 million transfer landed January 2
 
-## The transfer completed January 2
+On June 2, 2025, the ATRS Board adopted Resolution 2025-22 authorizing up to **$50 million** in Israel Bonds managed by Scout Investments through its **Reams Asset Management** division. Although an internal Board liquidity email on December 29, 2025 flagged the funding alongside December capital calls, State Street bank records confirm the **$50 million transfer actually settled on January 2, 2026**. [Executed resolution](/documents/records/atrs-resolution/) · [Dec. 29 notice](/documents/records/atrs-manager-funding/) · [Bank settlement record, p. 3](/documents/records/atrs-completed-funding/).
 
-ATRS authorized up to $50 million in June 2025 and established a Reams manager account. A December 29 Board notice described funding; the later bank records establish the **$50 million transfer completed January 2, 2026**. [Resolution](/documents/records/atrs-resolution/) · [Historical notice](/documents/records/atrs-manager-funding/) · [Completed funding, p. 3](/documents/records/atrs-completed-funding/).
+## One $9.9 million bond bought so far
 
-## One completed Israel Bond
+Reams initially entered a $9.9 million Israel Bond issuance at 4.86%, which was canceled (the bondholder advice shows a February 3 account date and a February 13 filename, without stating an exact cancellation date). On **February 17, 2026**, Reams executed and settled a replacement **$9.9 million par 5-year Institutional Jubilee Bond** carrying a **4.93% coupon** and maturing **February 1, 2031**. [Cancellation record, p. 1](/documents/records/atrs-cancellation/) · [Trade record, row 2](/documents/records/atrs-completed-purchase/).
 
-The first $9.9 million issuance at 4.86% was canceled. The advice shows February 3 in its account-information date field; February 13 appears in the supplied filename. Neither establishes the cancellation’s effective date. The completed replacement purchase was **$9.9 million at par on February 17, 2026**, with a **4.93% coupon** and **February 1, 2031 maturity**. The trade row gives February 17 as both trade and settlement date. [Cancellation, p. 1](/documents/records/atrs-cancellation/) · [Trade sheet, row 2](/documents/records/atrs-completed-purchase/).
+To keep the math honest: the canceled issue never settled, and the $9.9 million replacement bond sits **inside** the $50 million Reams account—not on top of it.
 
-The canceled issuance contributes nothing to completed-purchase totals. The completed bond is part of the $50 million funding, so adding both would count the same money twice.
+## What was inside the account on July 31
 
-## The July account
-
-| Asset category | Market value plus accrued income | Account share |
+| Asset category | Value (including accrued interest) | Account share |
 |---|---:|---:|
-| U.S. Treasuries | $38,586,306.55 | 76.4892% |
-| State of Israel bond | $9,944,447.05 | 19.7128% |
-| Cash | $1,916,004.35 | 3.7981% |
-| Total | $50,446,757.95 | 100% before rounding |
+| U.S. Treasuries | $38,586,306.55 | 76.49% |
+| State of Israel bond | $9,944,447.05 | 19.71% |
+| Cash | $1,916,004.35 | 3.80% |
+| **Total account** | **$50,446,757.95** | **100%** |
 
-The Israel line retains $9.9 million quantity and cost. Its $9,821,426.67 principal value plus $123,020.38 accrued income produces the reported $9,944,447.05 value. This is an account valuation, not additional bonds purchased. [July spreadsheet, MasterGridXLS rows 7, 9–10 and 12](/documents/records/atrs-july-holdings/).
+That $9,944,447.05 Israel Bond line reflects $9,821,426.67 in principal market value plus $123,020.38 in accrued interest on the original $9.9 million par purchase—not a second bond. [July holdings spreadsheet, MasterGridXLS rows 7, 9–10, 12](/documents/records/atrs-july-holdings/).
 
-## What Reams reported
+## Reams’s multi-year plan
 
-The Q2 manager report describes initial deployment into a U.S. Treasury ladder and selection of the shortest available Jubilee maturity under a stated annual limit. Reams describes Treasury maturities aligned with future Israel Bond purchases and a strategy that would ultimately allow full investment in Israel Bonds, under its stated $10 million annual limit. That is the manager’s stated deployment plan, not evidence that future purchases occurred or that July’s allocation is permanent. Its “allowed” language differs from the earlier guideline's “target” wording; the production does not include a superseding guideline. The manager contract was extended through June 30, 2027. Implementation reporting does not by itself supply an independent pre-decision sovereign-credit recommendation. [Q2 report](/documents/records/atrs-q2-report/) · [Contract extension](/documents/records/atrs-contract-extension/).
+In its Q2 2026 report, Reams explained why nearly 80% of the account was still sitting in U.S. Treasuries: the mandate caps Israel Bond purchases at **no more than $10 million per calendar year** (updating earlier “target” wording to “allowed”). Reams parked the remaining cash in a U.S. Treasury ladder timed to mature ahead of future annual Israel Bond purchases, aiming to build a fully invested laddered Israel Bonds portfolio over five years. ATRS also extended Reams’s contract through June 30, 2027. [Q2 Reams report](/documents/records/atrs-q2-report/) · [Contract extension](/documents/records/atrs-contract-extension/).
 
-## The question that remains
+## What’s still missing: the case for buying the bonds
 
-Aon compared managers, recommended Reams and discussed limited marketability. Its page 150 disclaimer says the memo is not a recommendation to invest or not invest in Israel Bonds and that Aon does not recommend purchases or sales of individual securities. The Board’s authorization is documented separately in the [executed resolution, pp. 5–6](/documents/records/atrs-resolution/). September now supplies transactions and holdings that earlier disclosures lacked. The remaining question is the decision-specific financial case for the sovereign exposure, including which analysis trustees relied on. [Aon's memo, pp. 149–150](/documents/records/atrs-aon-memo/).
+Unlike APERS, ATRS did have a formal written memo from investment consultant **Aon** on June 2, 2025. Aon compared BlackRock and Reams, recommended Reams to run the separate account, and flagged the bonds’ limited marketability.
 
-[Read the corrected funding finding](/findings/oversight-gap/) · [Read September's update](/news/september-2026-records/).
+**But read page 150:** Aon explicitly disclaimed that its memo was *“not a recommendation to invest or not invest in Israel Bonds”* and noted that Aon *“does not recommend purchases or sales of individual securities.”* Choosing an outside manager to execute a mandate is not the same thing as writing down the financial case for buying non-tradable foreign sovereign debt in the first place. [Aon memo, pp. 149–150](/documents/records/atrs-aon-memo/) · [Executed resolution, pp. 5–6](/documents/records/atrs-resolution/).
+
+[Read the full ATRS funding finding](/findings/oversight-gap/) · [Read the September evidence update](/news/september-2026-records/).

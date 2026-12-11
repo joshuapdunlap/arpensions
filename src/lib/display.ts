@@ -1,13 +1,12 @@
 // Shared display helpers for public pages.
 
-// The five safeguards, worded exactly as on /the-act/ and /legislators/.
-// The dated PDF brief still uses the older requirement names in investigation.json.
+// The five safeguards, shared across the homepage, /the-act/ and /legislators/.
 export const safeguards = [
-  {title: 'Explain repayment risk', detail: 'Prepare a written credit analysis before agreeing to the investment.'},
-  {title: 'Compare the options', detail: 'Show how reasonable alternatives compare on risk, expected return and access to the money.'},
-  {title: 'Explain the exit', detail: 'Describe restrictions on selling or transferring the investment before maturity.'},
-  {title: 'Make the financial case', detail: "Explain why this investment serves members' interests and fits the pension portfolio."},
-  {title: 'Publish the record', detail: 'Post the analysis and decision within 30 calendar days of the binding commitment, showing whether the transaction has settled.'},
+  {title: 'Explain repayment risk', detail: 'Write down a sovereign credit review before committing retirement money.'},
+  {title: 'Compare alternatives', detail: 'Show how comparable, legally eligible investments stack up on risk, yield, and liquidity.'},
+  {title: 'Spell out exit limits', detail: 'State plainly whether the bond can be sold or transferred early, and what holding to maturity means.'},
+  {title: 'State the financial case', detail: 'Explain in writing why the purchase serves pension members’ financial interests and fits the portfolio.'},
+  {title: 'Post the record', detail: 'Publish the analysis and decision within 30 calendar days of committing, noting whether the trade settled or was canceled.'},
 ];
 
 const shortMonths = ['Jan.', 'Feb.', 'March', 'April', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.'];

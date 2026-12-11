@@ -1,6 +1,6 @@
 ---
 title: What Aon advised ATRS
-description: The sources and evidence boundaries behind what Aon advised ATRS.
+description: Aon’s June 2, 2025 memo recommended Reams to manage the account—but explicitly disclaimed recommending Israel Bonds or individual securities.
 permalink: /findings/procedural-asymmetry/
 template: article
 sourceIds:
@@ -12,25 +12,22 @@ reviewedAt: '2026-09-16'
 updatedAt: '2026-09-16'
 ---
 
+ATRS’s June 2, 2025 Board packet included a real two-page memorandum from investment consultant **Aon**. Calling that “no advice” would be inaccurate—what matters is *what* Aon advised on, and what it explicitly refused to advise on.
 
-Aon's June 2, 2025 memorandum supplies substantive implementation and manager-selection advice with an explicit scope boundary.
+## Page 149: picking a manager
 
-## Page 149: how to carry out the strategy
+On physical page 149, Aon compares two outside managers—BlackRock (8 basis points) and Reams Asset Management (3 basis points)—to run a separate account, recommends Reams, and notes that Israel Bonds have limited marketability. [Read Aon’s two-page memo](/documents/records/atrs-aon-memo/).
 
-Page 149 discusses the separate-account route, compares BlackRock and Reams, recommends Reams and notes limited marketability. [Aon memorandum, physical pp. 149–150](/documents/records/atrs-aon-memo/).
+## Page 150: refusing to recommend the bonds
 
-## Page 150: trustees own the investment decision
+Turn to page 150, and Aon draws a bright line around its scope. The memo states explicitly that it is **“not a recommendation to invest or not invest in Israel Bonds”** and that Aon **“does not recommend purchases or sales of individual securities.”** The Board’s authorization appears separately in the [executed resolution, pp. 5–6](/documents/records/atrs-resolution/).
 
-Page 150 states that the memo is not a recommendation to invest or not invest in Israel Bonds and that Aon does not make purchase or sale recommendations for individual securities. That is a limit on this memo’s scope, not an affirmative assignment of legal duties to trustees. The Board’s authorization appears separately in the [executed resolution, pp. 5–6](/documents/records/atrs-resolution/). It would be inaccurate to call the memo no advice or no analysis.
+## What about the S&P rating sheet?
 
-## Credit material also exists
+ATRS’s FOIA production also contained an April 2024 S&P sovereign-rating update—so it isn’t true that the agency possessed zero external credit material. Still, having an older rating report in agency files doesn’t tell retirees whether trustees relied on it or how it compared against safer, liquid alternatives in June 2025. [Rating-report record](/documents/records/atrs-rating-report/).
 
-The ATRS production includes an external S&P rating report. Its presence defeats a claim that the agency possessed no external credit material. Possession alone does not establish commissioning, presentation to trustees or reliance for the June authorization. [Rating-report source locator](/documents/records/atrs-rating-report/).
+## The gap that remains
 
-## The decision-record question
+September 2026 records filled in *how* Reams executed the account ($50 million transferred Jan. 2; $9.9 million bond settled Feb. 17; Treasury ladder for the rest). What none of the records reviewed through September 15 supply is an independent pre-purchase memo answering the core financial question: why buying non-tradable Israel Bonds served ATRS members better than liquid alternatives. (Public records can’t rule out oral conversations—which is exactly why the case belongs in writing.)
 
-Which written credit, alternatives and portfolio-fit analysis supported the decision to acquire this sovereign exposure? The materials reviewed for this finding do not identify a developed independent recommendation on those underlying merits tied to the authorization or completed purchase. This review covers the June 2025 Board-packet memorandum, the produced rating material, and the September 2026 transaction and manager reports, through September 15. It does not exclude oral advice, unproduced work, or documents outside that review scope.
-
-September's transactions and manager reports resolve implementation questions. They do not automatically resolve the earlier merits question. [ATRS dossier](/evidence/atrs/).
-
-The [Integrity Act proposal](/legislators/) would make that financial case a standard written record while retaining trustee authority.
+The [Pension Investment Integrity Act](/legislators/) would make that pre-purchase written analysis standard across Arkansas pension systems while leaving investment decisions with trustees.

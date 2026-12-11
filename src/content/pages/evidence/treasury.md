@@ -1,7 +1,6 @@
 ---
 title: 'Treasury: a separate governance comparison'
-description: Background on financial advice and later investment decisions, outside the
-  pension proposal’s coverage.
+description: How the Arkansas State Treasury’s 2024 internal credit review compares to the pension boards—even though the Treasury sits outside our proposed bill.
 permalink: /evidence/treasury/
 section: Evidence
 template: agency
@@ -18,23 +17,24 @@ updatedAt: '2026-09-16'
 agency: treasury
 ---
 
+The **Arkansas State Treasury** is governed separately from Arkansas’s pension systems and is **not covered** by the Pension Investment Integrity Act. We keep its public records here for one simple reason: they show what written credit analysis actually looks like—and what happens when later purchases don’t tie back to it.
 
-This dossier provides background for the pension-governance question: can the public trace an investment decision to its financial reasoning? Treasury’s credit overview and later purchases offer a comparison. The State Treasury is separately governed from Arkansas’s pension systems and is outside the proposed Pension Investment Integrity Act’s coverage.
+## October 2024: staff recommended holding, not buying more
 
-## Advice and the later purchase
+On October 8, 2024, Treasury staff prepared a substantive two-page internal credit overview on Israel Bonds. Their conclusion was clear: hold existing positions as maturities rolled off while maintaining ongoing surveillance.
 
-Treasury's October 8, 2024 internal overview contained substantive credit discussion and recommended holding existing positions as maturities rolled off with continued surveillance. Two new positions totaling $20 million settled in May 2025 and appear in the June statement. The reviewed record does not identify a written reconciliation connecting that purchase to the earlier recommendation. That is a documentation question; it is not proof that nobody analyzed the decision. [Overview, p. 2](/documents/records/treasury-hold-overview/) · [June statement, p. 1](/documents/records/treasury-holdings/).
+Seven months later, in May 2025, the Treasury settled **$20 million in new Israel Bonds** (two $10 million positions shown on the June 30, 2025 bondholder statement). In the records reviewed through September 2026, no written memo reconciled those new purchases with the October 2024 hold recommendation. That doesn’t prove nobody discussed them—it shows why a written pre-purchase record matters when leadership overrides earlier staff guidance. [Credit overview, p. 2](/documents/records/treasury-hold-overview/) · [June 30, 2025 statement, p. 1](/documents/records/treasury-holdings/).
 
-## What the $50 million estimate assumes
+## Where the $50 million conditional estimate comes from
 
-A June 30, 2025 bondholder statement listed **$55 million**. A **projected cash-flow report** includes a **$5 million final maturity** with a February 2, 2026 post date. Subtracting that scheduled amount gives a **conditional $50 million residual estimate**, assuming the maturity reduced the June balance and no other transactions changed it. The projection does not establish proceeds received or a later holdings balance. The estimate is neither a confirmed minimum nor a newly verified September balance. [Statement, p. 1](/documents/records/treasury-holdings/) · [Cash-flow workbook, Sheet1 row 14](/documents/records/treasury-maturity/).
+The June 30, 2025 bondholder statement listed **$55 million** across seven Israel Bonds. A February 2, 2026 projected cash-flow worksheet listed a **$5 million final maturity** (CUSIP 46514TZG6, maturing Feb. 1, 2026). Subtracting that scheduled maturity gives a **conditional $50 million estimate**—assuming the maturity reduced the balance and nothing else changed. Because a projected worksheet isn’t a bank receipt or a new bondholder statement, we treat $50 million strictly as a conditional historical figure. [Statement, p. 1](/documents/records/treasury-holdings/) · [Cash-flow sheet, Sheet1 row 14](/documents/records/treasury-maturity/).
 
-## Why another $10 million is excluded
+## Why the February 17 $10 million payment is kept separate here
 
-The February 17 outgoing payment report says **“Processing By Bank.”** It establishes a payment instruction at that stage. It does not establish settlement, ownership or a $60 million current position. Both the $84.9 million historical calculation and $125 million mixed-stage illustration exclude it and remain conditional on the Treasury residual assumption. [Payment report, p. 1](/documents/records/treasury-processing-payment/).
+In the records reviewed through September 2026, an outgoing February 17, 2026 payment report for **$10 million** was still labeled **“Processing By Bank.”** Because a processing screen isn’t settlement proof on its own, our September background figures exclude that $10 million until follow-up records confirm whether it settled. [Payment report, p. 1](/documents/records/treasury-processing-payment/).
 
-## Contractual maturities are not completed events
+## Scheduled fall 2026 maturities
 
-The historical statement lists two $5 million positions maturing October 1, 2026 and a $10 million position maturing November 1, 2026. These are contractual dates recorded in the historical statement. They do not prove continued ownership, receipt of proceeds or any future reinvestment. [Statement, p. 1](/documents/records/treasury-holdings/).
+The June 30, 2025 statement also listed three bonds scheduled to mature in fall 2026: two $5 million bonds due **October 1, 2026** and one $10 million bond due **November 1, 2026**. Scheduled maturity dates on a 2025 statement don’t tell us whether those funds returned home or rolled into new bonds—only fresh Treasury records can confirm that. [Statement, p. 1](/documents/records/treasury-holdings/).
 
-[See the pension proposal](/legislators/) · [How we distinguish transaction stages](/methodology/).
+[Read our pension proposal](/legislators/) · [How we check and date records](/methodology/).

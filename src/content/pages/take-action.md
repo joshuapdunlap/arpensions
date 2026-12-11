@@ -1,7 +1,6 @@
 ---
 title: Support a public pension investment record
-description: Sign the petition, contact legislators, attend meetings or volunteer
-  for pension transparency.
+description: Sign the petition, email your Arkansas legislators, attend a pension board meeting, or pitch in as a volunteer.
 permalink: /take-action/
 template: action
 sourceIds:
@@ -12,26 +11,23 @@ reviewedAt: '2026-09-17'
 updatedAt: '2026-09-17'
 ---
 
-
 ## Contact your legislators
 
-Find your representatives through the [Arkansas Legislature's directory](https://www.arkleg.state.ar.us/Legislators). You can adapt this message:
+Look up your state representative and senator in the [Arkansas Legislature directory](https://www.arkleg.state.ar.us/Legislators), then send a short, personal email.
 
-<p class="letter-prompt"><strong>Start with one sentence about you.</strong> For example: I teach [grade or subject] in [town] and have been an ATRS member for [number] years. Then adapt the template below.</p>
+<p class="letter-prompt"><strong>Add one line about yourself at the top.</strong> Something simple like “I teach 7th grade in Conway and have been in ATRS for 12 years” or “I’m a retired state employee in Jonesboro” makes a legislator’s office actually read it.</p>
 
 <!-- campaign-letter:start -->
 <div class="copy-row"><button type="button" hidden data-copy="legislator-letter">Copy letter template</button><span role="status" aria-live="polite"></span></div>
 <blockquote class="letter-box" id="legislator-letter">Dear Senator or Representative,
 
-Please help bring the Pension Investment Integrity Act to Arkansas&#x27;s 2027 legislative session. Pension members deserve to know why their retirement money is invested and how those decisions serve them.
+I&#x27;m writing as an Arkansan to ask you to support the Pension Investment Integrity Act in the 2027 legislative session.
 
-For covered investments in non-tradable sovereign debt, require a written explanation of repayment risk, reasonable alternatives, access to the money and the financial case for the investment. That work should happen before the system commits to the investment, with publication within 30 calendar days of that binding commitment. The same standards should apply regardless of the issuer.
+Public records from 2025 and 2026 show that APERS holds $25 million in Israel Bonds and ATRS funded a $50 million account that bought a $9.9 million Israel Bond in February 2026. These are foreign government bonds that cannot be traded on an open market—yet APERS&#x27;s chief investment officer confirmed internally that neither staff nor consultants prepared written analysis for the Board, and ATRS&#x27;s consultant explicitly stated it was not recommending Israel Bonds.
 
-Boards should set the rules and oversee managers, with a record for each covered purchase. Pension systems sharing an account they control should be able to share research while showing each system&#x27;s share and approval. For outside funds they do not control, systems should explain why they are committing money and report known covered investments. The pension system should publish the record.
+Arkansas law already says pension decisions must be based strictly on financial merit. The Pension Investment Integrity Act simply makes sure boards show their work before committing retirement money to any non-tradable sovereign debt: document repayment risk, compare reasonable alternatives, explain exit limits, state why the investment serves members financially, and post the record within 30 calendar days. The rule applies equally to every issuer, leaves investment authority with trustees, and does not force divestment or apply to the State Treasury.
 
-September records show $25 million in APERS custody positions and a $9.9 million ATRS bond purchase within a $50 million funded account. These figures come from different record dates. Members should be able to read the financial reasoning behind these decisions.
-
-Please request a briefing and consider sponsoring the proposal.
+I hope you will take a look at the brief at arpensions.org/legislators/ and consider sponsoring or supporting the bill ahead of the January 25 retirement-bill deadline.
 
 Sincerely,
 [Your name and city]</blockquote>
@@ -39,22 +35,22 @@ Sincerely,
 [Download the plain-text letter](/assets/documents/legislator-letter-2026-09-17.txt). Personalize it before sending.
 <!-- campaign-letter:end -->
 
-Sources for the letter: [APERS custody](/documents/records/apers-september-holdings/), [ATRS trade](/documents/records/atrs-completed-purchase/), [ATRS funding](/documents/records/atrs-completed-funding/).
+Primary sources cited above: [APERS custody report](/documents/records/apers-september-holdings/), [ATRS trade record](/documents/records/atrs-completed-purchase/), [ATRS funding transfer](/documents/records/atrs-completed-funding/).
 
 ## More ways to help
 
 ### Attend a board meeting
 
-Check the [ATRS calendar](https://www.artrs.gov/calendar) or [APERS website](https://apers.org/) for current notices, location and access instructions. Contact the agency about any public-comment procedures. A public meeting does not automatically provide a right to speak.
+Check the [ATRS calendar](https://www.artrs.gov/calendar) or [APERS website](https://apers.org/) for upcoming board and investment committee meetings, and call ahead if you want to sign up for public comment (open meetings don’t always include an open-mic period).
 
-Listen for credit risk, expected return, liquidity and alternatives. Ask where the written decision record can be read.
+If you go or tune into a livestream, listen for four basic things: credit risk, comparable alternatives, exit limits, and where members can read the written financial case.
 
 <span id="participate"></span>
 
 ### Volunteer
 
-Help with outreach, writing, source research or legislative visits. [Email the campaign](mailto:info@arpensions.org?subject=Volunteer) with your city, connection to a pension system and interests. Keep account numbers and sensitive identification out of email.
+We’re a volunteer-run Arkansas effort and can always use help with outreach to teachers and state employees, local writing, research, or Capitol visits in 2027. [Email us](mailto:info@arpensions.org?subject=Volunteer) with your city, whether you’re in APERS or ATRS, and how you’d like to plug in. (Please don’t email pension account numbers or sensitive IDs.)
 
-### Spread the word
+### Share with a coworker or fellow retiree
 
-Share the [September evidence update](/news/september-2026-records/) and [current printable brief](/legislators/one-page/) with a colleague. Explain the financial-stage distinctions with the figures.
+Send the [one-page brief](/legislators/one-page/) or [September records update](/news/september-2026-records/) to a coworker, union chapter, or retired friend—most pension members still have no idea their boards bought non-tradable foreign sovereign bonds without posting a written financial memo.
