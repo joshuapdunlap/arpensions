@@ -1,7 +1,6 @@
 ---
 title: 'APERS: two positions, $25 million'
-description: September custody reporting resolves the later holdings amount while
-  leaving the decision-analysis question open.
+description: APERS now holds $25 million across two Israel Bonds—and confirmed in writing that neither staff nor consultants prepared written Board analysis.
 permalink: /evidence/apers/
 section: Evidence
 template: agency
@@ -17,25 +16,31 @@ updatedAt: '2026-09-16'
 agency: apers
 ---
 
+## Two bonds totaling $25 million
 
-## What September adds
+A preliminary Bank of New York custody report dated September 7, 2026 shows APERS holding two State of Israel bonds totaling **$25 million par**:
 
-The September 7, 2026 preliminary custody report identifies two State of Israel positions: **$15 million at 4.060%, maturing October 1, 2027**, and **$10 million at 4.670%, maturing August 1, 2028**. Together they total **$25 million par**. [Custody report, p. 1](/documents/records/apers-september-holdings/).
+- **$15 million** at **4.060%**, maturing October 1, 2027 (originally purchased October 15, 2025).
+- **$10 million** at **4.670%**, maturing August 1, 2028 (listed with an August 15, 2026 date on the custody report alongside an undated $10 million two-year bond request form).
 
-The second investment request states $10 million for a two-year institutional bond. It does not expose a separate execution timestamp. The custody line displays August 15, 2026; that date should not be attributed to the request form as independent settlement proof. [Request, p. 1](/documents/records/apers-august-request/).
+[September 7 custody report, p. 1](/documents/records/apers-september-holdings/) · [$10 million request form, p. 1](/documents/records/apers-august-request/).
 
-## Authorization and implementation
+## How the purchase got authorized
 
-The May 15, 2025 Investment Finance Subcommittee motion stated a $25 million to $50 million range. The first documented October 15 purchase was $15 million. That historical amount was below the stated lower end; the September report now reaches $25 million. This resolves the later holdings amount without retroactively explaining the first transaction or proving an authorization violation. [Minutes, pp. 1 and 4](/documents/records/apers-authorization/) · [October purchase](/documents/records/apers-purchase/).
+On May 15, 2025, Jason Brady—sitting as formal proxy for State Auditor Dennis Milligan—presented the Israel Bonds proposal to the APERS Investment Finance Subcommittee and moved to authorize **$25 million to $50 million**. The motion carried. APERS’s initial October 15 purchase of $15 million fell below that $25 million lower bound without a documented explanation in the files we received; adding the second $10 million bond brought total holdings to the $25 million mark. [Signed May 15 minutes, pp. 1 and 4](/documents/records/apers-authorization/) · [October 15 purchase record](/documents/records/apers-purchase/).
 
-## Whose account is represented
+## Keeping the portfolio share in perspective
 
-This is APERS custody reporting. Allocation of these positions among APERS-administered systems remains unresolved. Treat the $25 million as the documented APERS-reported amount, not an invented allocation to individual systems or members.
+On the September 7 custody report, the two Israel Bonds equal **20.80%** of that specific $120.2 million custody sub-account—**not** 20.80% of APERS’s entire $14+ billion pension fund (where $25 million is a tiny fraction of total assets). Because APERS administers multiple pooled systems, the records don’t specify how the $25 million is split across individual plans. [Custody report, pp. 1–2](/documents/records/apers-september-holdings/).
 
-The report's Israel subtotal is 20.80% of its displayed $120.2 million account market value. That is the share of this report's account, not 20.80% of the entire APERS pension portfolio. Par, market value and accrued income are different measures. [Custody report, pp. 1–2](/documents/records/apers-september-holdings/).
+## No written analysis for either purchase
 
-## The remaining documentation question
+The issue at APERS isn’t portfolio solvency—it’s that retirement money went into non-tradable foreign sovereign debt with no written financial case on file.
 
-The reviewed productions do not identify a Callan or other independent consultant sovereign-credit memorandum tied to either purchase. In February, the chief investment officer described the material prepared for the Board in a FOIA-search email. In its September 9 reply, APERS said no responsive records existed for request category 4: existing analyses, consultant recommendations, reviews and recorded decisions or instructions dated February 14 through September 7, 2026, concerning the specified Israel Bonds investment questions. These are bounded production and response findings; oral or unproduced work is not excluded. [February search email, physical p. 3,081](/documents/records/apers-analysis-email/) · [September request and reply, category 4](/documents/records/apers-september-response/).
+When we asked APERS for the written analysis behind the decision, Chief Investment Officer Carlos Borromeo put it bluntly in a February 13, 2026 internal email to agency counsel Laura Gilson (copying Executive Director Amy Fecher):
 
-A useful next public record would connect credit risk, expected return, liquidity, alternatives and the authorization terms to each purchase. [Read the proposed safeguard](/legislators/).
+> “Laura I did not prepare anything for the Board on this topic, and I am certain that the investment consultants did not either. I know the board approved the investment at the investment committee and at the board meeting. Any other records that are stated in the request, implementation plan, etc., none of that exists.”
+
+After the second $10 million bond appeared, we filed a follow-up request on September 8 specifically asking for any analyses, consultant recommendations, reviews, or recorded decisions from February 14 through September 7, 2026. APERS replied the next day that **no responsive records existed**. While public-records responses can’t rule out unwritten conversations, no Callan or staff sovereign-credit memo has surfaced for either bond. [Borromeo email, p. 3,081](/documents/records/apers-analysis-email/) · [September 8 request & September 9 reply](/documents/records/apers-september-response/).
+
+Before committing retiree funds to illiquid sovereign debt, members deserve a clear written record covering repayment risk, alternatives, exit limits, and why the deal serves the fund. [Read our legislative proposal](/legislators/).

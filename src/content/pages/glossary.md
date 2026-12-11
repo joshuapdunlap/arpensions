@@ -1,7 +1,6 @@
 ---
 title: A guide to the financial terms
-description: Plain-language definitions for authorization, funding, settlement, par,
-  marketability and related terms.
+description: Plain-English definitions for par value, manager funding, settlement, marketability, and the other bond terms used on this site.
 permalink: /glossary/
 template: article
 sourceIds:
@@ -12,47 +11,46 @@ reviewedAt: '2026-09-16'
 updatedAt: '2026-09-16'
 ---
 
-
-These terms keep unlike amounts and stages from becoming misleading totals.
+Bond paperwork uses a lot of technical words that are easy to tangle up. Here’s what each term means in plain English.
 
 ## Authorization
 
-Permission to invest up to an amount or within a range. It does not establish that money moved.
+A board vote giving permission to invest up to a set dollar cap or range. An authorization doesn’t mean any money has actually moved yet.
 
 ## Manager funding
 
-Money transferred into an investment manager's account. It may be invested across several assets or held as cash.
+Cash transferred into an outside investment manager’s account—like ATRS’s $50 million transfer to Reams. That cash can sit in U.S. Treasuries or money-market funds until the manager buys individual bonds.
 
 ## Purchase and settlement
 
-A purchase is a security transaction. Settlement is its completion through delivery and payment. Use the status and dates in the underlying records.
+A purchase is the trade agreement to buy a bond; settlement is when the cash and bond actually change hands. Until a trade settles, it can still be canceled (as happened with ATRS’s first 4.86% issue).
 
 ## Holding
 
-An asset shown in an account at a particular date. A later observation of the same holding does not create another purchase.
+An asset sitting in an account on a given statement date. Seeing the same bond listed again six months later means the fund still owns it—not that it bought another one.
 
 ## Par
 
-The security's face amount. It differs from its market value, purchase cost and income earned but not yet paid.
+The face value of a bond—the principal amount promised back at maturity. Par value is different from today’s market price or interest earned so far.
 
 ## Accrued income
 
-Interest earned but not yet received. Some account reports combine it with principal value; label that combined measure explicitly.
+Interest a bond has earned since its last coupon payment but hasn’t paid out yet. Some custody spreadsheets add accrued interest into a bond’s market value; we always label when they do.
 
 ## Liquidity and marketability
 
-How readily an asset can be converted to cash, on what terms and with what price uncertainty. Transfer restrictions and lack of a secondary market can limit that ability.
+How easily and quickly a fund can sell an investment for cash without taking a steep hit. Israel Bonds have no secondary trading market and carry strict transfer restrictions, meaning a pension fund generally has to hold them until maturity even if interest rates rise.
 
 ## Derived residual
 
-A calculation from older evidence. Treasury's conditional $50 million estimate subtracts a projected $5 million maturity from a $55 million historical statement. It assumes the maturity occurred and no other changes. The projection does not independently confirm proceeds or subsequent holdings.
+An estimate calculated by subtracting a scheduled maturity from an older statement—like subtracting a projected $5 million February 2026 maturity from Treasury’s June 2025 $55 million statement to get $50 million. It’s an informed estimate, not a fresh bank statement.
 
 ## Mixed-stage measure
 
-A total combining different kinds of observations. The $125 million measure substitutes full ATRS manager funding for the security inside it; it is not $125 million in Israel Bonds holdings.
+A combined figure that mixes cash transferred to a manager with actual bonds held elsewhere—like adding ATRS’s full $50 million Reams account to APERS’s $25 million in bonds. We avoid using mixed-stage numbers as holdings totals.
 
 ## Fiduciary determination
 
-In this campaign proposal, a written explanation connecting the acquisition to material financial risk, return and portfolio fit for the pension plan.
+Under our proposed Integrity Act, a written explanation tying a specific bond purchase to retirees’ financial interests, risk profile, and portfolio fit under Arkansas’s pecuniary-only law (Act 498).
 
-[Apply these distinctions to the evidence](/evidence/).
+[Apply these terms to the agency records](/evidence/).

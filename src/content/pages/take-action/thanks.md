@@ -1,6 +1,6 @@
 ---
 title: Thank you for supporting pension integrity
-description: Next steps and contact information after taking part in the campaign.
+description: Next steps after signing the petition or reaching out about Arkansas pension transparency.
 permalink: /take-action/thanks/
 noindex: true
 template: action
@@ -9,11 +9,10 @@ reviewedAt: '2026-09-16'
 updatedAt: '2026-09-16'
 ---
 
+Thanks for standing up for a public financial record on Arkansas’s retirement funds.
 
-Thank you for taking part in the campaign for a public pension investment record.
+If you just signed on Action Network, check your email or the Action Network confirmation screen for your receipt. The single best follow-up right now is sending a quick personal note to your own state representative and senator before the January 25, 2027 retirement-bill deadline.
 
-If you arrived after submitting the Action Network form, use the confirmation shown by Action Network to confirm its receipt. Visiting this page alone does not verify a signature, delivery or email subscription.
+[Write your legislators](/take-action/#contact-your-legislators) · [Read the evidence](/evidence/) · [Volunteer](/take-action/#volunteer).
 
-[Read the latest evidence](/evidence/) · [Share the proposal](/legislators/) · [Volunteer](/take-action/#volunteer).
-
-Questions about a submission or campaign contact information: [info@arpensions.org](mailto:info@arpensions.org).
+Questions? Reach us anytime at [info@arpensions.org](mailto:info@arpensions.org).
