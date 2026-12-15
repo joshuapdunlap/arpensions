@@ -1793,7 +1793,7 @@
   },
   {
     "id": "treasury-residual",
-    "claim": "Treasury $50M is a conditional estimate: June 2025 $55M less projected February 2026 $5M maturity.",
+    "claim": "The earlier $50 million Treasury estimate used the June 2025 statement and a projected maturity. The July report and May interest notice supersede the estimate.",
     "sourceIds": [
       "treasury_holdings",
       "treasury_maturity"
@@ -1829,15 +1829,16 @@
   },
   {
     "id": "treasury-processing",
-    "claim": "The extra $10M Treasury payment remains processing evidence.",
+    "claim": "The morning wire report showed processing. The seller later confirmed receipt and the issuer reported the new bond on its May interest notice.",
     "sourceIds": [
-      "treasury_processing"
+      "treasury_processing",
+      "treasury_may_coupon"
     ],
-    "locator": "Outgoing Payments Report p. 1, Processing By Bank",
+    "locator": "February 17 wire report, p. 1. May 1 notice, physical p. 1, last bond row.",
     "scope": "Payment status at report date",
     "asOf": "2026-02-17",
     "interpretation": "Exclude from confirmed totals.",
-    "boundary": "No settlement, ownership or $60M current position established.",
+    "boundary": "The wire report alone shows the morning processing status. It predates the seller’s acknowledgment and subsequent holding evidence.",
     "pages": [
       "/corrections/",
       "/evidence/treasury/"
@@ -1874,7 +1875,7 @@
     "scope": "Mixed-date calculation containing an assumption-dependent component",
     "asOf": "2026-09-16",
     "interpretation": "50M + 25M + 9.9M = 84.9M.",
-    "boundary": "Not a confirmed floor, same-day holding or valuation. Treasury projected maturity and no-other-changes assumptions apply; processing and canceled issuance excluded.",
+    "boundary": "Historical illustration from an older Treasury estimate. Retired from current reporting.",
     "pages": [
       "/corrections/",
       "/evidence/treasury/",
@@ -1921,7 +1922,7 @@
     "scope": "Mixed dates and transaction stages",
     "asOf": "2026-09-15",
     "interpretation": "50M + 25M + 50M = 125M.",
-    "boundary": "Not $125M Israel Bonds holdings; ATRS security already inside funding. The Treasury residual is conditional on the projected maturity reducing the prior balance and no other changes; not a confirmed lower bound.",
+    "boundary": "Historical illustration from an older Treasury estimate. Retired from current reporting.",
     "pages": [
       "/corrections/",
       "/evidence/treasury/",
@@ -3314,6 +3315,38 @@
         "kind": "page-metadata-and-social-card",
         "location": "/assets/images/social-cards/evidence--atrs.png"
       }
+    ]
+  },
+  {
+    "id": "treasury-july-reported-positions",
+    "claim": "Treasury’s July report lists seven Israel Bonds. Their face values total $60 million on the May payment notice.",
+    "sourceIds": [
+      "treasury_july_portfolio",
+      "treasury_may_coupon"
+    ],
+    "locator": "July ROI Report, Detail rows 735–743. May payment notice, physical p. 1.",
+    "interpretation": "Match the July positions to the principal balances shown on the May payment notice.",
+    "scope": "Separate State Treasury evidence",
+    "asOf": "2026-07-31",
+    "boundary": "Dated observations. October and November maturity dates alone do not establish the disposition of the proceeds or present holdings.",
+    "pages": [
+      "/evidence/treasury/",
+      "/corrections/"
+    ]
+  },
+  {
+    "id": "atrs-reams-september-account-value",
+    "claim": "The December board packet reports a $50,177,586 market value for the Reams (Scout Investments) account as of September 30.",
+    "sourceIds": [
+      "atrs_december_board_packet"
+    ],
+    "locator": "December 7 board packet, physical p. 131, Reams (Scout Investments) row.",
+    "interpretation": "The account-level market value dates to the end of the third quarter.",
+    "scope": "ATRS separate account market value",
+    "asOf": "2026-09-30",
+    "boundary": "Whole-account value. The table gives no bond-level breakdown for this account.",
+    "pages": [
+      "/evidence/atrs/"
     ]
   }
 ]

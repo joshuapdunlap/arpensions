@@ -1,6 +1,7 @@
 ---
 title: Corrections and evidence updates
-description: A public log of every substantive update, retired figure, and privacy revision made to this site.
+description: Changes to the public account following the September 2026 APERS and
+  ATRS productions.
 permalink: /corrections/
 template: updates
 sourceIds:
@@ -14,42 +15,65 @@ sourceIds:
 - capitol_itinerary
 - treasury_hold
 - treasury_processing
-reviewedAt: '2026-09-17'
-updatedAt: '2026-11-24'
+- treasury_may_coupon
+- treasury_july_portfolio
+- atrs_december_board_packet
+reviewedAt: '2026-12-15'
+updatedAt: '2026-12-15'
 ---
 
-When new public records come in—or when we tighten a claim or scrub private info—we log it here in plain English instead of quietly editing the past.
 
-## November 24, 2026 — Privacy updates to historical PDFs
+## December 15, 2026 — Treasury purchase confirmed and pension brief updated
 
-We updated twelve historical email, briefing, marketing, purchase, and news PDFs to mask personal contact info, distribution lists, payment administration fields, and embedded links while preserving original page order and URLs. Each entry in the [download catalog](/assets/documents/) lists its source and hash history.
+Our September snapshot showed a $10 million Treasury payment still processing. The September 11 release contains the seller’s February 17 acknowledgment and an interest notice for the new bond. Treasury’s July 31 report lists the same seven positions as the interest notice, totaling $60 million in face value. That replaces our earlier $50 million Treasury estimate. We’ve retired the statewide estimates that used it. What happened to the $20 million that was due in October and November is still open. [Treasury records](/evidence/treasury/).
 
-## September 17, 2026 — Major updates from September APERS & ATRS records
+We updated the [one-page pension brief](/legislators/one-page/) to explain more clearly what APERS reported in response to our request and what Aon advised ATRS about. The December ATRS board packet adds a September 30 value for the whole Reams account. [ATRS records](/evidence/atrs/).
 
-| Earlier claim or figure | Updated record (Sept. 2026) |
+## November 24, 2026 — privacy revisions to historical downloads
+
+Twelve historical email, briefing, marketing, purchase and news PDFs now show selected regions of the records. We removed contact details, distribution lists, payment administration and embedded links. The download addresses and original page order are preserved. Each entry in the [download catalog](/assets/documents/) identifies its source and explains the extract. Copies distributed before this revision may still contain the earlier material.
+
+## September evidence updates
+
+Reviewed September 17, 2026. This log explains substantive changes to the public account and the limits that remain.
+
+| Earlier account | Current evidence and correction |
 |---|---|
-| APERS held $15 million | October 2025’s $15 million purchase remains a historical event; a September 7 custody report shows APERS now holds **$25 million** across two bonds ($15M + $10M). Plan-level split across APERS-administered systems isn’t shown. |
-| ATRS funded Reams on Dec. 29, 2025 | December 29 was Rod Graves’s internal notice email; State Street bank records confirm the $50 million transfer settled **January 2, 2026**. |
-| ATRS records stopped at manager funding | September FOIA files added the canceled 4.86% issue, the settled Feb. 17 **$9.9 million** bond (4.93%), July 31 holdings, and Reams’s Q2 report. |
-| ATRS’s $50 million could be read as all Israel Bonds | Only **$9.9 million** was invested in an Israel Bond as of July 31; the rest sat in U.S. Treasuries ($38.59M) and cash ($1.92M). |
-| “$65 million” / “$115 million” campaign headlines | Retired. APERS and ATRS are presented separately; Treasury background figures ($84.9M / $125M) are clearly labeled conditional and mixed-date. |
-| Treasury’s Feb. 17 $10M payment counted as settled | Excluded in the September snapshot while only “Processing By Bank” evidence was on file. |
-| Blanket “zero analysis” phrasing | Retired in favor of exact records: APERS CIO confirmed no written Board analysis; ATRS had Aon’s manager-selection memo (with its merits disclaimer) and a 2024 S&P update; Treasury had a 2024 internal credit memo. |
-| Naming a “lone dissenter” or treating every itinerary stop as a confirmed meeting | Dropped unsupported individual-vote claims; separated scheduled itinerary stops from participant-confirmed and seller-reported meetings. |
-| Treating ASHERS as a current zero holding or formal rejection | Scoped accurately to Robyn Smith’s May and July 2025 statements, without claiming 2026 verification or a Board rejection vote. |
+| APERS's documented purchase was $15 million | Historical October 2025 purchase remains $15 million; September 7 custody positions total $25 million. Allocation among APERS-administered systems is unresolved. |
+| ATRS funding was attributed to December 29, 2025 | That was the notice date. Bank records establish January 2, 2026 completion. |
+| ATRS public reporting ended at manager funding | September production supplies transactions, cancellation, holdings through July and Q2 manager reporting. |
+| ATRS's full $50 million could be read as Israel Bonds | The completed security is $9.9 million within the funded account. July also shows U.S. Treasuries and cash. |
+| $65 million / $115 million headlines | Retired in September. The separate $84.9 million and $125 million estimates were retired after the Treasury records review described above. |
+| Treasury processing treated as a purchase | The separate $10 million remains processing evidence and is excluded. |
+| Blanket zero-analysis language | Aon manager advice, Treasury internal analysis and ATRS rating material exist. The question is decision-specific analysis and reliance. |
+| A named lone dissenter or every itinerary stop treated as completed | No unsupported individual-vote claim is retained. Scheduled, participant-confirmed and seller-reported encounters are distinguished. |
+| ASHERS treated as a current zero position or affirmative rejection | May and July 2025 agency statements are dated; neither establishes present holdings or the cause of non-adoption. |
 
-Sources: [APERS custody](/documents/records/apers-september-holdings/) · [ATRS funding](/documents/records/atrs-completed-funding/) · [ATRS trade](/documents/records/atrs-completed-purchase/) · [ATRS July holdings](/documents/records/atrs-july-holdings/) · [Treasury payment](/documents/records/treasury-processing-payment/) · [Aon memo](/documents/records/atrs-aon-memo/) · [Treasury credit overview](/documents/records/treasury-hold-overview/) · [ATRS S&P report](/documents/records/atrs-rating-report/) · [April itinerary](/documents/records/capitol-itinerary/) · [ASHERS July email](/documents/records/ashers-no-purchase/).
+Sources: [APERS custody](/documents/records/apers-september-holdings/), [ATRS funding](/documents/records/atrs-completed-funding/), [trade](/documents/records/atrs-completed-purchase/), [July holdings](/documents/records/atrs-july-holdings/), [Treasury processing](/documents/records/treasury-processing-payment/), [Aon advice](/documents/records/atrs-aon-memo/), [Treasury analysis](/documents/records/treasury-hold-overview/), [ATRS rating source](/documents/records/atrs-rating-report/), [itinerary](/documents/records/capitol-itinerary/), [ASHERS July statement](/documents/records/ashers-no-purchase/).
 
-## September 16, 2026 — Source & proposal refinements
+## September 16 source clarifications
 
-- **APERS September response:** Linked directly to the Sept. 8 request and Sept. 9 reply confirming no responsive written analyses existed for Feb. 14–Sept. 7, 2026, and separated the undated $10 million request form from its receipt date. [Read the exchange](/documents/records/apers-september-response/).
-- **ATRS cancellation date:** Stopped attributing the Feb. 13 filename date as the effective cancellation date; the exhibit itself shows a Feb. 3 account date and doesn’t state an exact cancellation date. [Cancellation record](/documents/records/atrs-cancellation/).
-- **Treasury estimate wording:** Replaced “floor” phrasing with explicit conditional language on the projected Feb. 2026 $5 million maturity. [Treasury comparison](/evidence/treasury/).
-- **Aon memo table:** Added an accessible HTML transcription of Aon’s manager comparison alongside the PDF exhibit. [Aon memo](/documents/records/atrs-aon-memo/).
-- **Broker-account masking:** Removed broker-account fields from the May 2025 and Nov. 2023 purchase-confirmation PDFs while keeping all financial facts intact (logged in the [download catalog](/assets/documents/)).
-- **Outside managers & pooled funds:** Expanded the [Integrity Act blueprint](/the-act/how-it-works/) to cover outside managers, shared controlled pools, and external commingled funds, with 30-day publication tied to binding commitments.
-- **Action Network alignment:** Updated the [Action Network petition](https://actionnetwork.org/petitions/stand-for-pension-integrity?source=arpensions) on September 15 to match the corrected September figures and the prospective, issuer-neutral proposal.
+- **APERS response:** the September no-record statement now links to the September 8 request and September 9 reply, category 4, covering the specified February 14–September 7 records. The undated investment form is labeled separately from its receipt date. [Read the request and response](/documents/records/apers-september-response/).
+- **ATRS cancellation:** February 13 came from the filename and is no longer presented as the cancellation’s effective date. The exhibit’s account-information date is February 3; the exact cancellation date is not established. The February 17 completed replacement purchase is unchanged. [Cancellation record](/documents/records/atrs-cancellation/).
+- **Treasury calculation:** the $5 million row is a projection. The $50 million residual and mixed-date $84.9 million and $125 million calculations are now explicitly conditional, without “floor” terminology. [Assumptions and source](/evidence/treasury/).
+- **Aon scope:** the page 150 disclaimer limits the memo’s recommendations. It does not itself assign legal duties to trustees. The manager comparison is now available as a checked HTML table. [Two-page memo](/documents/records/atrs-aon-memo/).
+- **Historical PDF privacy:** broker-account fields were removed from the May 2025 and November 2023 purchase-confirmation derivatives. The financial evidence and original URLs remain available. Original and replacement hashes and the reason are recorded in the [download history](/assets/documents/). Originals are retained privately; this does not erase copies previously distributed.
+- **Context and locators:** the SFOF speech is identified as unclaimed-property preparation, and the legislative calendar citation includes the page 3 recess qualification.
+
+## September 17: clearer explanations of the proposal
+
+The Act pages and current handout now use simpler language to explain the same proposed safeguards. Detailed legal-review and implementation questions remain in the campaign's working documents. Earlier dated downloads remain available as historical versions.
+
+## September 16 proposal development
+
+The proposal now explains how the rules would apply when outside managers buy investments, pension systems share an account, or a system joins an outside fund. The pension system would publish the record within 30 calendar days of committing to the investment, showing settlement separately. [Read the examples](/the-act/how-it-works/).
+
+## Dated downloads and external petition
+
+Historical downloads retain their original dates and may contain superseded figures. Use the current [evidence overview](/evidence/) and [printable policy brief](/legislators/one-page/) for the revised account.
+
+**September 15, 2026:** this revised evidence account was published, and the petition description and letter were updated to reflect these corrections and the prospective, issuer-neutral proposal. [Read the current petition on Action Network](https://actionnetwork.org/petitions/stand-for-pension-integrity?source=arpensions). Email updates are selected by default; use “Edit Subscription Preferences” before signing to review or change that choice.
 
 ## Report a correction
 
-Spot an error or missing nuance? Email [info@arpensions.org](mailto:info@arpensions.org?subject=Source%20correction) with the page, the line at issue, and the source record.
+Send the page, disputed claim and supporting record to [info@arpensions.org](mailto:info@arpensions.org?subject=Source%20correction).

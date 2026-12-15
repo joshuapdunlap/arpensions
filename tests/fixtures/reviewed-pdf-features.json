@@ -72,7 +72,15 @@
     ]
   },
   "/assets/documents/pension-investment-integrity-act-brief-2026-09-17.pdf": {
-    "sha256": "7edb58a870b18395e28451b9c65ff25280b29389027f2783449f358a99fd35fe",
+    "sha256": "80d679ac3f9fb1f14b91f31418cd344e6402ae2645a0b55b2213fc84b74f553b",
+    "features": [
+      "contact or path",
+      "links",
+      "metadata"
+    ]
+  },
+  "/assets/documents/pension-investment-integrity-act-brief-2026-12-15.pdf": {
+    "sha256": "e35ab02f6596584c4878f5e6059cd99893d09541ec37be26575d251d6589c86e",
     "features": [
       "contact or path",
       "links",
@@ -101,6 +109,12 @@
     "sha256": "0f140d32f7919c9a353fd91ba8dca85cbdca8499c3fab4c80bc6766842decc25",
     "features": [
       "links",
+      "metadata"
+    ]
+  },
+  "/assets/documents/treasury-may-2026-interest-payment-excerpt.pdf": {
+    "sha256": "c3591d7a168071a4785c760dab3386ef382db6aeedc8638871d4d6e5f286835c",
+    "features": [
       "metadata"
     ]
   },

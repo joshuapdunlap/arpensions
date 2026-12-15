@@ -46,8 +46,8 @@ September baseline boundaries:
 
 - APERS's $25 million is a dated custody amount; allocation among APERS-administered systems is unresolved.
 - ATRS's $9.9 million bond is inside its $50 million funding. Purchase and later holding are observations of the same asset.
-- Treasury's $50 million is conditional on a projected $5 million maturity reducing a historical $55 million statement and no other transactions. The projection does not establish receipt or later holdings. Its separate $10 million processing payment remains excluded.
-- The $84.9 million historical calculation and $125 million mixed-stage illustration combine different dates and share the Treasury assumption. Neither is a confirmed floor or current holding. Derived residuals are ineligible for direct-evidence measures; historical calculations require their assumption.
+- The September 11, 2026 Treasury production documents the February $10 million purchase and identifies seven positions through July 31. The face amounts on the May interest notice total $60 million for the same seven bonds. Receipt and disposition of the fall maturity proceeds remain open.
+- The older $50 million Treasury estimate, $84.9 million calculation and $125 million mixed-stage illustration have been retired from public reporting. The historical inputs remain in the evidence ledger.
 
 Never sum all financial records indiscriminately. Follow explicit inclusion rules in the financial code and tests. Separate par from value including accrued income. Source percentages may contain rounding error; preserve values and label the display basis.
 

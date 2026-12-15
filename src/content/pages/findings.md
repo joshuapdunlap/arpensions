@@ -1,6 +1,7 @@
 ---
 title: Six findings from the public record
-description: Six source-backed findings on consultant advice, ATRS’s $50 million account, the Auditor’s office, ASHERS, SFOF, and bond liquidity.
+description: Six source-backed findings about advice, execution, official roles and
+  financial review.
 permalink: /findings/
 template: article
 sourceIds:
@@ -14,30 +15,31 @@ reviewedAt: '2026-09-15'
 updatedAt: '2026-09-15'
 ---
 
-Six focused briefs tracing how Arkansas’s 2025–2026 Israel Bonds decisions moved through state offices—each linked straight to the underlying records.
 
-## [What Aon actually advised ATRS](/findings/procedural-asymmetry/)
+Advice, transactions, official roles and disclosure questions behind the pension reform proposal.
 
-Aon recommended Reams to manage the account—while explicitly declining to recommend buying Israel Bonds.
+## [What Aon advised ATRS](/findings/procedural-asymmetry/)
 
-## [Where ATRS’s $50 million actually went](/findings/oversight-gap/)
+Substantive manager advice exists; underlying investment merits remain a separate question.
 
-Bank and custody records show $50 million settled January 2, $9.9 million bought a 5-year bond in February, and ~$40.5 million sat in U.S. Treasuries and cash in July.
+## [Where ATRS's $50 million went](/findings/oversight-gap/)
 
-## [The Auditor’s office and the pension votes](/findings/auditor-channel/)
+September records document completed funding, the $9.9 million replacement bond and later holdings.
 
-Signed APERS minutes show Auditor proxy Jason Brady presenting and moving the $25M–$50M authorization, while Capitol outreach emails show seller meetings ahead of the votes.
+## [The Auditor's office and pension decisions](/findings/auditor-channel/)
+
+Signed records identify proxy participation; correspondence identifies coordination and promotion.
 
 ## [The ASHERS comparison](/findings/control-case/)
 
-Israel Bonds sellers pitched the Highway Employees’ Retirement System too—yet ASHERS confirmed in May and July 2025 that it held no Israel Bonds and wasn’t buying them.
+Dated agency messages report no bonds and no purchases, without proving an affirmative rejection.
 
-## [The national promotional network (SFOF)](/findings/sfof-pipeline/)
+## [The national promotional network](/findings/sfof-pipeline/)
 
-FOIA emails show Israel Bonds circulating through the State Financial Officers Foundation, including an Auditor staffer offering contacts to other states right after Arkansas’s pension votes.
+Records trace examples, contacts and preparation without attributing unproven control.
 
-## [The seller and the liquidity catch](/findings/regulatory-record/)
+## [The seller and liquidity](/findings/regulatory-record/)
 
-Israel Bonds can’t be resold on a secondary market, and checking a seller’s full regulatory record—including both an 1986 suspension and its reinstatement—belongs in routine due diligence.
+Marketability and regulatory history deserve review with dispositions and limits intact.
 
-[Read the agency evidence overview](/evidence/) · [Read the 2027 Integrity Act brief](/legislators/).
+[Read the evidence overview](/evidence/) · [Read the safeguards](/legislators/).

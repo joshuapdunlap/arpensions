@@ -66,8 +66,8 @@ pdf.setTitle(f'Pension Investment Integrity Act | {date_label}')
 pdf.setAuthor('Arkansans for Pension Integrity')
 pine=HexColor('#013237');muted=HexColor('#496354');rule=HexColor('#b8cdbb')
 styles={
- 'body':ParagraphStyle('body',fontName='Mulish',fontSize=9.2,leading=13,textColor=pine,spaceAfter=0),
- 'small':ParagraphStyle('small',fontName='Mulish',fontSize=8.1,leading=11.5,textColor=muted),
+ 'body':ParagraphStyle('body',fontName='Mulish',fontSize=10.25,leading=14.5,textColor=pine,spaceAfter=0),
+ 'small':ParagraphStyle('small',fontName='Mulish',fontSize=8.5,leading=12,textColor=muted),
  'h2':ParagraphStyle('h2',fontName='Spartan',fontSize=16,leading=18,textColor=pine),
 }
 def para(text,x,y,width,style='body'):
@@ -78,19 +78,19 @@ pdf.setFillColor(HexColor('#e6f9e4'));pdf.setFont('Spartan',27);pdf.drawString(3
 pdf.setFont('Mulish',10);pdf.drawString(38,704,'A campaign proposal for the 2027 Arkansas regular session')
 y=665
 y=para('<b>'+escape(campaign['headline'])+'</b> '+escape(data['policy']['summary']),38,y,536)-17
-y=para('THE DOCUMENTED PENSION RECORD',38,y,536,'h2')-10
+y=para('WHAT THE RECORDS SHOW',38,y,536,'h2')-10
 pdf.setStrokeColor(rule);pdf.line(38,y,574,y);y-=13
-y=para(f'<b>APERS: {millions("apers_september_holding")} par.</b> Two positions in the {record_date("apers_september_holding")} custody report, marked preliminary. The earlier {millions("apers_october_purchase")} purchase is a historical event. Allocation among APERS-administered systems remains unresolved.',38,y,536)-8
-y=para(f'<b>ATRS: {millions("atrs_february_purchase")} par.</b> Completed bond purchase {record_date("atrs_february_purchase")}, inside the {millions("atrs_january_funding")} manager account funded {record_date("atrs_january_funding")}. The account also held U.S. Treasuries and cash. Funding and its underlying bond must not be added together.',38,y,536)-15
+y=para(f'<b>APERS.</b> The preliminary {record_date("apers_september_holding")} custody report lists two Israel Bonds totaling {millions("apers_september_holding")} in face value. APERS said it had no records responsive to our request for analysis and decision records for February 14 through September 7, 2026.',38,y,536)-8
+y=para(f'<b>ATRS.</b> The teacher retirement system transferred {millions("atrs_january_funding")} to the Reams account on {record_date("atrs_january_funding")}. Reams used part of that money to buy a {millions("atrs_february_purchase")} Israel Bond on {record_date("atrs_february_purchase")}. Aon explained why it recommended Reams and left the investment decision to ATRS.',38,y,536)-15
 y=para('FIVE SAFEGUARDS FOR PENSION MEMBERS',38,y,536,'h2')-9
 for i,item in enumerate(data['requirements']):
     y=para(f'<b>{i+1}. {escape(item["title"])}.</b> {escape(item["description"])}',38,y,536)-7
 y-=6
 y=para('HOW THE PROPOSAL WOULD WORK',38,y,536,'h2')-8
 y=para(escape(campaign['operatingSummary']),38,y,536)-8
-y=para('Help bring the Integrity Act to the 2027 session. Ask your legislators to support it, share this brief, or request a conversation at <b>info@arpensions.org</b>. Read the proposal and examples at <b>arpensions.org/the-act/</b>.',38,y,536)-14
+y=para('<b>We’re seeking a sponsor before January 25, 2027.</b> To talk about the bill, email <link href="mailto:info@arpensions.org"><b>info@arpensions.org</b></link>. Read the proposal at <link href="https://arpensions.org/the-act/"><b>arpensions.org/the-act/</b></link>.',38,y,536)-14
 pdf.setStrokeColor(rule);pdf.line(38,y,574,y);y-=10
-y=para('<b>Source trail:</b> APERS September custody, physical p.1; ATRS completed funding, p.3; ATRS completed trade, transaction row2. Aon’s implementation and manager-selection advice is substantive; the campaign asks for a consistent decision-specific financial explanation. Reviewed source exhibits: <b>arpensions.org/documents/</b>.',38,y,450,'small')-8
+y=para('<b>Read the records:</b> APERS custody report, p. 1, and September 9 response, item 4. ATRS funding record, p. 3, trade sheet, row 2, and Aon memo, pp. 149–150. The links are on the <link href="https://arpensions.org/legislators/one-page/"><b>web version of this brief</b></link>.',38,y,450,'small')-8
 pdf.drawImage(str(images/'campaign-qr.png'),515,y+8,width=58,height=58)
 pdf.linkURL('https://arpensions.org/go/',(515,y+8,573,y+66),relative=0)
 if y<36:raise RuntimeError(f'Brief exceeds one-page space: baseline {y}')

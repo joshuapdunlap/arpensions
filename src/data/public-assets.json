@@ -776,5 +776,24 @@
     "treatment": "Reviewed plain-text request/response excerpts. Requester identity and contacts, identity attachment, signature contact details, unrelated categories and quoted chain omitted; no facsimile invented.",
     "previews": [],
     "transcript": "REVIEWED REQUEST AND AGENCY RESPONSE EXCERPTS\nPlain-text transcription, not an agency PDF. Line wrapping normalized; brackets identify omissions.\n\nSubject: Arkansas FOIA request - September 2026 APERS Israel Bonds holdings and governing records\nRequest sent: September 8, 2026, 12:56 p.m. CDT\n[Requester identity, contact details, identity attachment and unrelated request categories omitted.]\n\nRequest category 4:\nExisting analyses, consultant recommendations, reviews, and recorded decisions or instructions dated February 14 through September 7, 2026 concerning APERS’s Israel Bonds exposure, suitable alternative investments, credit, yield/return, fees, liquidity, concentration, cash requirements, additional purchases, renewal, maturity proceeds or non-reinvestment.\n\nAgency response: September 9, 2026, 20:42:05 UTC (3:42 p.m. CDT)\nFrom: Laura Gilson, APERS General Counsel\n\n4. Existing analyses, consultant recommendations, reviews, and recorded decisions or instructions dated February 14 through September 7, 2026 concerning APERS’s Israel Bonds exposure, suitable alternative investments, credit, yield/return, fees, liquidity, concentration, cash requirements, additional purchases, renewal, maturity proceeds or non-reinvestment. No responsive APERS records exist for this requested category.\n\n[Salutation, other request categories and answers, signature contact details and quoted message chain omitted. The response also supplied two attachments for the holdings and transaction categories; those are separately available in the source library.]\n"
+  },
+  "treasury_may_coupon": {
+    "assetUrl": "/assets/documents/treasury-may-2026-interest-payment-excerpt.pdf",
+    "sha256": "c3591d7a168071a4785c760dab3386ef382db6aeedc8638871d4d6e5f286835c",
+    "pages": 1,
+    "treatment": "Published crop of the interest table. Mail and account fields, barcodes and the QR code are outside the crop.",
+    "originalFile": "May 2026 Coupons - Israel Bonds_Redacted.pdf",
+    "originalLocator": "Physical page 1, Interest Details table. Last bond row and Total Payment line.",
+    "reviewedAt": "2026-12-15",
+    "previews": [
+      {
+        "url": "/assets/exhibits/treasury-may-2026-interest-payment-page-1.png",
+        "width": 918,
+        "height": 570,
+        "caption": "Interest Details table from the May 1 notice, physical page 1."
+      }
+    ],
+    "transcript": "SELECTED FIELDS FROM THE INTEREST DETAILS TABLE\nPayment date: May 1, 2026.\n13th Institutional Jubilee FIX 5Y 4.93 2031/02/01. Principal balance: $10,000,000. Gross and net payment: $101,301.37.\nTotal payment across the seven listed bonds: $1,095,809.59.",
+    "transcriptScope": "Selected fields transcribed from the last bond row and total line. The PDF contains the full payments table."
   }
 }

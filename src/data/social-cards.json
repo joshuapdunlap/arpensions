@@ -135,9 +135,17 @@
     "url": "/assets/images/social-cards/documents--records--treasury-holdings.png",
     "title": "Treasury June 30, 2025 bondholder statement"
   },
+  "/documents/records/treasury-july-portfolio/": {
+    "url": "/assets/images/social-cards/documents--records--treasury-july-portfolio.png",
+    "title": "Treasury July 31, 2026 portfolio report"
+  },
   "/documents/records/treasury-maturity/": {
     "url": "/assets/images/social-cards/documents--records--treasury-maturity.png",
     "title": "Treasury projected final-maturity cash flow"
+  },
+  "/documents/records/treasury-may-interest-notice/": {
+    "url": "/assets/images/social-cards/documents--records--treasury-may-interest-notice.png",
+    "title": "Treasury May 1, 2026 interest payment notice"
   },
   "/documents/records/treasury-processing-payment/": {
     "url": "/assets/images/social-cards/documents--records--treasury-processing-payment.png",

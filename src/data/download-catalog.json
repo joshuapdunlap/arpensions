@@ -407,7 +407,7 @@
     "contextId": "pension-investment-integrity-act-brief-2026-09-16",
     "title": "Pension Investment Integrity Act: September 16, 2026 brief",
     "provenance": "Generated from the September 16 campaign proposal and reviewed public evidence. Campaign material, not an agency record.",
-    "scope": "September 16 campaign version, preserved unchanged. Use the September 17 version for current outreach."
+    "scope": "September 16 campaign version, preserved unchanged. Use the December 15 version for current outreach."
   },
   {
     "url": "/assets/documents/legislator-letter-2026-09-16.txt",
@@ -415,22 +415,45 @@
     "contextId": "legislator-letter-2026-09-16",
     "title": "Legislator letter: September 16, 2026",
     "provenance": "Generated from the September 16 campaign proposal and reviewed public evidence. Campaign material, not an agency record.",
-    "scope": "September 16 campaign version, preserved unchanged. Use the September 17 version for current outreach."
+    "scope": "September 16 campaign version, preserved unchanged. Use the December 15 version for current outreach."
   },
   {
     "url": "/assets/documents/pension-investment-integrity-act-brief-2026-09-17.pdf",
-    "category": "Current campaign materials",
+    "category": "Historical campaign materials",
     "contextId": "pension-investment-integrity-act-brief-2026-09-17",
     "title": "Pension Investment Integrity Act: September 17, 2026 brief",
     "provenance": "Campaign-authored explanation of the proposal, using reviewed public evidence.",
-    "scope": "The five safeguards and how they would apply to outside managers and shared funds. A proposal for the 2027 legislative session."
+    "scope": "September 17 campaign version. The December 15 campaign materials are current."
   },
   {
     "url": "/assets/documents/legislator-letter-2026-09-17.txt",
-    "category": "Current campaign materials",
+    "category": "Historical campaign materials",
     "contextId": "legislator-letter-2026-09-17",
     "title": "Legislator letter: September 17, 2026",
     "provenance": "Campaign-authored explanation of the proposal, using reviewed public evidence.",
-    "scope": "The five safeguards and how they would apply to outside managers and shared funds. A proposal for the 2027 legislative session."
+    "scope": "September 17 campaign version. The December 15 campaign materials are current."
+  },
+  {
+    "url": "/assets/documents/treasury-may-2026-interest-payment-excerpt.pdf",
+    "category": "Reviewed evidence",
+    "contextId": "treasury-may-2026-interest-payment-excerpt",
+    "title": "Treasury May 1, 2026 interest payment notice",
+    "sourceId": "treasury_may_coupon"
+  },
+  {
+    "url": "/assets/documents/pension-investment-integrity-act-brief-2026-12-15.pdf",
+    "category": "Current campaign materials",
+    "contextId": "pension-investment-integrity-act-brief-2026-12-15",
+    "title": "Pension Investment Integrity Act: December 15, 2026 brief",
+    "provenance": "Campaign-authored explanation based on cited APERS and ATRS records.",
+    "scope": "One-page handout for the 2027 proposal, with the five safeguards and legislative filing date."
+  },
+  {
+    "url": "/assets/documents/legislator-letter-2026-12-15.txt",
+    "category": "Current campaign materials",
+    "contextId": "legislator-letter-2026-12-15",
+    "title": "Legislator letter: December 15, 2026",
+    "provenance": "Campaign-authored letter for constituents to personalize.",
+    "scope": "An editable request to sponsor or support the 2027 proposal."
   }
 ]

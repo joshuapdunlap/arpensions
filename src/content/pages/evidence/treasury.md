@@ -1,6 +1,6 @@
 ---
 title: 'Treasury: a separate governance comparison'
-description: How the Arkansas State Treasury’s 2024 internal credit review compares to the pension boards—even though the Treasury sits outside our proposed bill.
+description: The Treasury’s written credit review, later Israel Bond purchases and the last holdings report we’ve reviewed.
 permalink: /evidence/treasury/
 section: Evidence
 template: agency
@@ -9,32 +9,31 @@ sourceIds:
 - treasury_holdings
 - treasury_maturity
 - treasury_processing
-- apers_september_holdings
-- atrs_completed_purchase
-- atrs_completed_funding
-reviewedAt: '2026-09-16'
-updatedAt: '2026-09-16'
+- treasury_may_coupon
+- treasury_july_portfolio
+reviewedAt: '2026-12-15'
+updatedAt: '2026-12-15'
 agency: treasury
 ---
 
-The **Arkansas State Treasury** is governed separately from Arkansas’s pension systems and is **not covered** by the Pension Investment Integrity Act. We keep its public records here for one simple reason: they show what written credit analysis actually looks like—and what happens when later purchases don’t tie back to it.
+The **Arkansas State Treasury** invests separately from the pension systems covered by the Pension Investment Integrity Act. Its records show what a written credit review looks like and why it helps to have one when investment decisions change.
 
-## October 2024: staff recommended holding, not buying more
+## October 2024 staff recommendation
 
 On October 8, 2024, Treasury staff prepared a substantive two-page internal credit overview on Israel Bonds. Their conclusion was clear: hold existing positions as maturities rolled off while maintaining ongoing surveillance.
 
-Seven months later, in May 2025, the Treasury settled **$20 million in new Israel Bonds** (two $10 million positions shown on the June 30, 2025 bondholder statement). In the records reviewed through September 2026, no written memo reconciled those new purchases with the October 2024 hold recommendation. That doesn’t prove nobody discussed them—it shows why a written pre-purchase record matters when leadership overrides earlier staff guidance. [Credit overview, p. 2](/documents/records/treasury-hold-overview/) · [June 30, 2025 statement, p. 1](/documents/records/treasury-holdings/).
+Seven months later, the Treasury settled **$20 million in new Israel Bonds**. The June 30, 2025 bondholder statement lists both purchases. The records we’ve reviewed contain no written explanation of how those purchases fit with the October recommendation. [Credit overview, p. 2](/documents/records/treasury-hold-overview/) · [June 30, 2025 statement, p. 1](/documents/records/treasury-holdings/).
 
-## Where the $50 million conditional estimate comes from
+## The February 2026 purchase went through
 
-The June 30, 2025 bondholder statement listed **$55 million** across seven Israel Bonds. A February 2, 2026 projected cash-flow worksheet listed a **$5 million final maturity** (CUSIP 46514TZG6, maturing Feb. 1, 2026). Subtracting that scheduled maturity gives a **conditional $50 million estimate**—assuming the maturity reduced the balance and nothing else changed. Because a projected worksheet isn’t a bank receipt or a new bondholder statement, we treat $50 million strictly as a conditional historical figure. [Statement, p. 1](/documents/records/treasury-holdings/) · [Cash-flow sheet, Sheet1 row 14](/documents/records/treasury-maturity/).
+The first wire report for the **$10 million** February purchase said “Processing By Bank.” In records Treasury released September 11, the seller confirmed receiving the wire on February 17 and the issuer’s May 1 payment notice shows the new bond paying its first interest. The purchase is now documented. [Original wire report](/documents/records/treasury-processing-payment/) · [May interest notice](/documents/records/treasury-may-interest-notice/).
 
-## Why the February 17 $10 million payment is kept separate here
+## What the July report shows
 
-In the records reviewed through September 2026, an outgoing February 17, 2026 payment report for **$10 million** was still labeled **“Processing By Bank.”** Because a processing screen isn’t settlement proof on its own, our September background figures exclude that $10 million until follow-up records confirm whether it settled. [Payment report, p. 1](/documents/records/treasury-processing-payment/).
+The July 31, 2026 portfolio report lists the same seven bonds shown on the May interest notice. Their face values total **$60 million**, including the February purchase. The July report is the latest Treasury portfolio report we’ve reviewed. [July portfolio report, Detail rows 735–743](/documents/records/treasury-july-portfolio/) · [May interest notice](/documents/records/treasury-may-interest-notice/).
 
 ## Scheduled fall 2026 maturities
 
-The June 30, 2025 statement also listed three bonds scheduled to mature in fall 2026: two $5 million bonds due **October 1, 2026** and one $10 million bond due **November 1, 2026**. Scheduled maturity dates on a 2025 statement don’t tell us whether those funds returned home or rolled into new bonds—only fresh Treasury records can confirm that. [Statement, p. 1](/documents/records/treasury-holdings/).
+Two $5 million bonds reached their scheduled maturity on **October 1, 2026**, followed by a $10 million bond on **November 1, 2026**. Treasury acknowledged our request for the maturity records on December 11. We’re still looking for records that show whether the money came in and how Treasury used it. [July portfolio report](/documents/records/treasury-july-portfolio/).
 
 [Read our pension proposal](/legislators/) · [How we check and date records](/methodology/).

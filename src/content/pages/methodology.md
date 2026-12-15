@@ -1,6 +1,7 @@
 ---
 title: How we work
-description: How we gather Arkansas public records, separate transaction stages, verify documents, protect privacy, and handle corrections.
+description: Our approach to provenance, transaction stages, bounded findings and
+  corrections.
 permalink: /methodology/
 template: article
 sourceIds:
@@ -10,40 +11,41 @@ sourceIds:
 - atrs_completed_funding
 - atrs_completed_purchase
 - treasury_hold
-reviewedAt: '2026-09-16'
-updatedAt: '2026-09-16'
+reviewedAt: '2026-12-15'
+updatedAt: '2026-12-15'
 ---
 
-Good oversight only works if a skeptic can check your math and arrive at the same facts. Here is how we verify every record we publish.
 
-## 1. We start with agency records
+Good advocacy depends on source-faithful claims and a public record readers can check.
 
-We file Arkansas Freedom of Information Act requests for board packets, signed minutes, correspondence, manager contracts, credit memos, trade confirmations, and custody statements. We keep raw agency productions separate from public exhibits, label every document with its agency, filename, page locator, and date type (for example, when a trade settled vs. when an agency emailed a file), and avoid relying on press summaries when primary records exist.
+## We request the decision records
 
-## 2. We read the actual pages—not just keyword searches
+The investigation collects agency productions covering packets, minutes, correspondence, contracts, analysis, transactions and holdings. Original evidence is preserved separately from published derivatives. A source record identifies its agency, original filename and locator, and labels what its date represents: a message, decision, transaction, account snapshot, reporting period, scheduled maturity or reference check. Production receipt and filename dates do not establish transaction dates.
 
-OCR text and keyword search help locate pages, but spreadsheets, scanned tables, and PDF margins matter. We inspect rendered pages and underlying spreadsheet rows before citing them, and we never treat a failed keyword search as proof that a document doesn’t exist.
+## We read the file in context
 
-## 3. We keep each type of record in its lane
+Text extraction and automated search are locator aids. Rendered pages, original spreadsheet rows and surrounding material matter when layout or data types affect meaning. We do not treat a failed keyword search as proof that a record does not exist.
 
-Signed minutes prove what motion passed; an outreach itinerary proves a stop was scheduled, not that a meeting happened; a seller’s email shows what the seller reported; and a bank transfer record carries more weight for settlement than an earlier heads-up email. Every record page in our library states clearly what the document does and doesn’t establish.
+## We tie important claims to a specific record
 
-## 4. We don’t mix stages or double-count money
+Signed minutes establish the motion recorded. A schedule establishes a planned meeting. A seller's message establishes the seller's account. A completed bank record carries more weight for completion than an earlier notice. Each source page explains what it supports and its limits.
 
-A board authorization isn’t a purchase, funding an outside manager’s account isn’t buying a bond, and seeing the same bond on a later custody report isn’t a new purchase. Par value, market value, and accrued interest are kept distinct.
+## We organize the money by decision stage
 
-That’s why we keep APERS ($25 million on Sept. 7) and ATRS ($9.9 million bond inside its $50 million Reams account) separate rather than mashing them into one same-day total. Our [Treasury background page](/evidence/treasury/#cross-agency-measures) explains how older cross-agency figures ($84.9 million and $125 million) were assembled and why they’re conditional.
+Authorization, funding, purchase, settlement, holding, maturity and processing are distinct. Par and value including accrued income are also distinct. A later holding of the same security is not an additional purchase.
 
-## 5. We state no-records findings accurately
+The September Treasury production superseded the estimate used for the earlier statewide calculations. Our [Treasury background page](/evidence/treasury/#cross-agency-measures) gives the dated holdings and explains why we retired those estimates.
 
-When APERS’s chief investment officer confirms internally that neither staff nor consultants prepared written analysis for the Board—and APERS later replies that no responsive analysis exists for the second purchase—we report exactly what those records show without claiming they prove nobody ever spoke orally. Likewise, we report Aon’s manager-selection advice alongside its page 150 disclaimer, and ATRS’s April 2024 S&P update alongside its limits. [Read our Aon finding](/findings/procedural-asymmetry/).
+## We bound absence findings
 
-## 6. We scrub personal and banking details
+The reviewed APERS productions do not identify an independent consultant sovereign-credit memo tied to the purchases. That does not exclude oral or unproduced work. Aon supplied substantive implementation advice; Treasury supplied internal credit analysis; ATRS possessed external rating material. [Read the analysis finding](/findings/procedural-asymmetry/).
 
-Before posting any exhibit, we mask personal contact information, requester details, and bank or custody account numbers while leaving the substantive text, dates, dollar figures, and official roles untouched. Every exhibit image is a literal page or rectangular crop, with commentary kept outside the image.
+## We protect private and operational information
 
-## 7. We log corrections openly
+Published derivatives exclude private and operational identifiers where required. A derivative must preserve the source's substantive words, amounts, dates and status. Evidence images are literal source pages or rectangular crops, with explanatory captions outside the image.
 
-When new FOIA productions settle an open question or overturn an earlier estimate—as happened in September 2026—we update the site and record the change on our [corrections page](/corrections/). When a historical PDF is revised for privacy, we log the old and new SHA-256 hashes in the [download catalog](/assets/documents/).
+## We correct the public account
 
-Spot something we should check? Email [info@arpensions.org](mailto:info@arpensions.org).
+New evidence can resolve earlier gaps. [Corrections](/corrections/) explains the September changes. Privacy corrections can replace a public derivative at its existing address, with the original hash and reason recorded in the download history. Original evidence is retained privately. Historical dated downloads remain historical; the current explanation is this site's reviewed September content. No archive-wide record-count headline is used without a new count audit.
+
+Send source questions or corrections to [info@arpensions.org](mailto:info@arpensions.org).
