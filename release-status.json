@@ -8,35 +8,33 @@
   "approvedSourceDigest": "f37ae19b0967353fd1edef83f01ead6547a8823bfe6f83c95bdf69d139bea309",
   "notes": "Approved production-based preview. Publishes the December one-pager and pension and Treasury evidence updates while retaining the previously deployed homepage copy.",
   "lastDeployment": {
-    "release": "source-path-privacy-2026-11-24",
-    "commit": "584829c2ec04d2e3c9cf3c2fd1bd9da84b198788",
-    "sourceCommit": "fa1d1c88c43507b2b7eb848e0faae028a6efc1dc",
-    "sourceDigest": "7d7ee42af76a58eedf7c8215a467c734fa83fa9008abd122a168cfd4c289af39",
-    "publishedAt": "2026-11-24T21:39:01Z",
-    "verifiedOn": "2026-11-24",
+    "release": "pension-brief-evidence-2026-12-15",
+    "commit": "f6b2a878ab7e83a1e56364d313961526907d9d7c",
+    "sourceCommit": "f6b2a878ab7e83a1e56364d313961526907d9d7c",
+    "sourceDigest": "f37ae19b0967353fd1edef83f01ead6547a8823bfe6f83c95bdf69d139bea309",
+    "publishedAt": "2026-12-15T21:41:58Z",
+    "verifiedOn": "2026-12-15",
     "site": "https://arpensions.org/",
-    "workflow": "https://github.com/joshuapdunlap/arpensions/actions/runs/45493086760",
-    "artifactSha256": "ec84f4eaededb72dca726db896b7f5c8ff2eef760c505b83510aa9fabe761f42",
+    "workflow": "https://github.com/joshuapdunlap/arpensions/actions/runs/49654342054",
+    "artifactSha256": "17d687f0c0a3052cb9355d24a7bd0030ac5216b0e1db8ffdd8b4f76415ba5c78",
     "status": "deployed-and-verified",
     "checks": {
-      "searchDiscovery": true,
-      "search": {
-        "query": "Reams",
-        "resultOpened": "https://arpensions.org/documents/records/atrs-contract-extension/",
-        "confirmedHeading": "Reams contract extension"
+      "onePageBrief": {
+        "url": "https://arpensions.org/legislators/one-page/",
+        "reviewedDate": "2026-12-15",
+        "pdf": "https://arpensions.org/assets/documents/pension-investment-integrity-act-brief-2026-12-15.pdf",
+        "pdfSha256": "e35ab02f6596584c4878f5e6059cd99893d09541ec37be26575d251d6589c86e",
+        "pdfPages": 1,
+        "pdfMatchesReviewedFile": true,
+        "historicalSeptemberPdfMatchesArchivedFile": true,
+        "letterMatchesReviewedFile": true
       },
-      "sourcePagePrivacy": {
-        "index": "https://arpensions.org/documents/",
-        "pagesListed": 33,
-        "pagesChecked": 33,
-        "pagesWithPrivateFolderPathsBeforeRelease": 15,
-        "pagesWithPrivateFolderPathsAfterRelease": 0,
-        "scope": [
-          "Original record filenames",
-          "Exact locator values",
-          "Visible page text scanned for private path patterns"
-        ]
-      }
+      "homepageCopyAndStylesMatchReviewedBuild": true,
+      "evidenceAndCorrectionsPagesVerified": [
+        "/evidence/atrs/",
+        "/evidence/treasury/",
+        "/corrections/"
+      ]
     }
   },
   "petitionPublicCopyVerifiedAt": "2026-12-15T21:40:04.697153+00:00"
