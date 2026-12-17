@@ -34,7 +34,7 @@
     "src/content/pages/methodology.md": "2b4a6b97c76ca463456c5d7dbcc2a2f9e1875bd7df92004b1c95ae138e41c353",
     "src/content/pages/network.md": "d98721ec759e54ffd1e56b452393b83d94ca53f672199ba829c21fd372c2f143",
     "src/content/pages/news/september-2026-records.md": "83365e13667c83d95e6b816dc9445c7d4183b79d9eebd5ed7b1ac39a6cc8e2b1",
-    "src/content/pages/news.md": "61d8ea8a4c93c7a212c7876c83245bba37cb224bc22c4617650cfdf4cf038ad7",
+    "src/content/pages/news.md": "98ef11b497b1e166ba154831d7b4156a1db95031037ad6c253b83e230ea6b116",
     "src/content/pages/press.md": "6ceb467307e4a1797f45a93e73c441fad60c6d03aaa7b644051db0d7c888e28f",
     "src/content/pages/privacy.md": "75520b0c86c37e5546cf806a9a4c03d657b66e5bac00fb65a58ebd4c342ec65b",
     "src/content/pages/public-employees.md": "e5eeb21f231b0f8b5cc5ef4031e050b833244556581d774393e8a527994f8223",
@@ -52,12 +52,12 @@
     "src/pages/documents/index.astro": "31f1779f7e6fc239d89aebfb8bc7c49145950e905034c872f561713aa26d73c0",
     "src/pages/documents/records/[slug].astro": "aa3be3f2e1b0378ce6dd0a532bfa856df8fca78e27102a4939a7fbf5acf4a238",
     "src/pages/go/index.astro": "7ee8028bae6e9db1a5d45cbad8ced8285a628f0dc3e112344c828ed1022c0cec",
-    "src/pages/index.astro": "a3a45e5fa924b01423885e8707502e8057eaed92a481a3eb9ecb661c793b7c11",
+    "src/pages/index.astro": "186e01461cb8b5eb20bf0cb5cff4ae5bb1eb64f1c40a5f11f6e6c80fc32454bf",
     "src/pages/search.astro": "b843ed4a4762a75c42a7847bb6536807c2bf69f2b6cc48d4e3e58cd2d5b25b64"
   },
   "outputs": {
     "public/assets/documents/legislator-letter-2026-12-15.txt": "7c7f997d14268540a89b06377980e0b10eae64673c062afe8e480ba75e18cb61",
-    "public/assets/documents/pension-investment-integrity-act-brief-2026-12-15.pdf": "04391d3e567c24b416f7827eb552c720d5a47ac12c5fb117b6d230b6c7470777",
+    "public/assets/documents/pension-investment-integrity-act-brief-2026-12-15.pdf": "581a6269dcca06a719ce3d2a5f60b5f0c08723b0460b60c8f4a6d73f1cf010d3",
     "public/assets/images/campaign-qr.png": "c56cd44ec171d9225b58e273bb2ab2712c169229bd3ac9e5a6b11a4c1d7f9cab",
     "public/assets/images/og-rebuild.png": "8626a1ee2aa78c1a602156cfa5afcfda317d330da97e69c0608617d39a8f7b1e",
     "public/assets/images/social-cards/about.png": "b1a5e53df6fb0df6398ea68d11736c8ce0dbe3c0d80b9235ed225d59af8e10ab",

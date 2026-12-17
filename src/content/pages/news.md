@@ -25,12 +25,12 @@ updatedAt: '2026-12-17'
 
 Dated developments in the records and the campaign for a public pension investment record.
 
-## December 17, 2026 — ATRS Q3–Q4 statements and Treasury’s $20 million reinvestment
+## December 17, 2026 — ATRS Q3–Q4 statements and zero pre-purchase review records ahead of January 15
 
-New public records released December 15–17 bring both ATRS and the State Treasury through November 30, 2026:
+New ATRS public records released December 17 bring the Reams `4NZB` pension account through November 30, 2026:
 
-- **ATRS (`4NZB`):** Reams’s November 30 appraisal shows **$50.79 million** total account value, with the **$9.9 million** Israel Bond (`46515DSQ6`, rated Moody’s `Baa1` / S&P `A`) unchanged at **-$237,088** unrealized loss and **$11,313** in Q1–Q3 management fees. Crucially, the first **$10 million U.S. Treasury ladder rung (`91282CJT9`) matures January 15, 2027**, aligned for ATRS’s next annual Israel Bond purchase window—ten days before the legislature’s retirement-bill filing deadline—and ATRS counsel confirmed in writing on December 17 under Ark. Code Ann. § 25-19-105(a)(3)(A) that ATRS holds zero post-September 8 non-Board consultant memos, manager correspondence, staff deployment instructions, or pre-purchase credit/alternatives analyses ahead of that maturity. [Updated ATRS dossier](/evidence/atrs/).
-- **State Treasury (background comparison):** Treasury confirmed all **$20 million** in October and November maturities settled—and that staff immediately reinvested **$20 million** on November 1–2 into new 3-year (`5.67%`) and 10-year (`6.59%`, due 2036) Israel Bonds, keeping **$60 million** par invested with the October 27 order email confirmed in writing as the sole approval record. [Updated Treasury dossier](/evidence/treasury/).
+- **Holdings, value, and fees (`4NZB`):** Reams’s November 30 appraisal shows **$50.79 million** total account value (`+1.58%` gross since inception; Q3 `-0.52%`), with the single **$9.9 million** Israel Bond (`46515DSQ6`, rated Moody’s `Baa1` / S&P `A`) unchanged at **-$237,088** unrealized loss and **$11,313** in Q1–Q3 management fees. All security identifiers (CUSIP, ISIN, and SEDOL) are now unredacted.
+- **January 15, 2027 maturity with zero fresh review records:** The first **$10 million U.S. Treasury ladder rung (`91282CJT9`) matures January 15, 2027**, aligned for ATRS’s next annual Israel Bond purchase window—ten days before the legislature’s retirement-bill filing deadline. In a same-day written determination under Ark. Code Ann. § 25-19-105(a)(3)(A), ATRS counsel confirmed that ATRS holds **no** post-September 8 non-Board consultant memos, manager correspondence, staff deployment instructions, or pre-purchase credit/alternatives analyses ahead of that maturity. [Updated ATRS dossier](/evidence/atrs/).
 
 ## December 15, 2026 — A new one-pager for the January filing deadline
 
@@ -62,6 +62,6 @@ APERS's May 15 subcommittee motion named a $25 million to $50 million range; ATR
 
 ## Background reference
 
-Treasury records are available as a [separate governance comparison](/evidence/treasury/), where financial advice and later purchases help illustrate the need for a public decision record. Treasury is outside the pension proposal’s coverage.
+Treasury records are available as a [separate governance comparison](/evidence/treasury/) (updated December 17 through November 30, 2026), where financial advice and later purchases help illustrate the need for a public decision record. Treasury is outside the pension proposal’s coverage.
 
 [How this site updates its claims](/corrections/).
