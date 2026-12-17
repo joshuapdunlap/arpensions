@@ -571,6 +571,66 @@
       "subject": "Funding, purchases and holdings",
       "dateType": "packet",
       "dateNote": "The board packet is dated December 7. The table reports account values as of September 30, 2026."
+    },
+    "atrs_november_appraisal": {
+      "title": "ATRS Reams Q3 quarterly report, Nov. 30 appraisal & Q3 fee invoice",
+      "agency": "ATRS",
+      "date": "2026-11-30",
+      "receivedDate": "2026-12-17",
+      "locator": "2026-09-30 Quarterly.pdf (p. 7), 2026-11-30 appraisal.pdf (pp. 1–2), and 2026-09-30 Invoice.pdf (p. 1).",
+      "originalFile": "2026-11-30 appraisal.pdf",
+      "recordUrl": "https://arfilings.org/records/atrs-foia-2026-12-17-reams-q3-q4-cusips/",
+      "summary": "As of November 30, 2026, the Reams 4NZB account stood at $50,791,427 market value (+1.58% gross since inception; Q3 -0.52%). The $9.9 million Israel Bond (46515DSQ6) remained unchanged at $9,703,027 market value including accrued interest (-$237,088 unrealized loss; 19.10% of the account), Q3 fees were $3,763 ($11,313 cumulative Q1–Q3), and a $10 million U.S. Treasury note (91282CJT9) matures January 15, 2027.",
+      "treatment": "Cleared public-archive record and SHA-256-verified exhibits hosted at arfilings.org (EXH-2026-0079 through EXH-2026-0081; wire routing and credit account numbers burn-redacted on invoice).",
+      "documentType": "Holdings report",
+      "subject": "Funding, purchases and holdings",
+      "dateType": "account-as-of",
+      "dateNote": "Appraisal and flash report as of November 30, 2026; produced by ATRS on December 17, 2026."
+    },
+    "atrs_december_cusips": {
+      "title": "ATRS unredacted-CUSIP revision & Item 3 determination",
+      "agency": "ATRS",
+      "date": "2026-12-17",
+      "receivedDate": "2026-12-17",
+      "locator": "2026-02-15_13th Jubilee.pdf (pp. 1–3), 2026_Blotter.pdf, 2026_trade.pdf, and Dec. 17 Executive Director determination.",
+      "originalFile": "2026-02-15_13th Jubilee.pdf",
+      "recordUrl": "https://arfilings.org/records/atrs-foia-2026-12-17-reams-q3-q4-cusips/",
+      "summary": "ATRS produced 18 revised secured PDFs unredacting CUSIPs (46515DSP8 canceled; 46515DSQ6 active; U.S. Treasury ladder 91282CJT9, 91282CMF5, 91282CJW2, 91282CGM7) and confirmed in writing that no additional Board resolutions or Authorized Representative designations exist beyond Resolution 2025-22.",
+      "treatment": "Cleared public-archive record and SHA-256-verified exhibits hosted at arfilings.org (EXH-2026-0082 and EXH-2026-0083; account fields and Computershare holder barcode redacted).",
+      "documentType": "Transaction record",
+      "subject": "Funding, purchases and holdings",
+      "dateType": "document",
+      "dateNote": "Revised production and written Item 3 determination delivered December 17, 2026."
+    },
+    "treasury_november_reinvestment": {
+      "title": "Treasury Oct/Nov maturities & Nov. 1 $20 million reinvestment records",
+      "agency": "State Treasury",
+      "date": "2026-11-30",
+      "receivedDate": "2026-12-15",
+      "locator": "TGEN - NOV 2026 - ACCT 485 - Non-US Goc - Israel.xlsx, CIR-0054170, CIR-0054171, and Communications_Redacted.pdf (pp. 94–95, 103, 224).",
+      "originalFile": "TGEN - NOV 2026 - ACCT 485 - Non-US Goc - Israel.xlsx",
+      "recordUrl": "https://arfilings.org/records/treasury-foia-2026-12-15-maturities-reinvestment/",
+      "summary": "All $20 million in October 1 and November 1 maturities settled on schedule. On October 27, Treasury ordered $20 million in new Israel Bonds wired November 2—$10 million 3-year at 5.67% (46515DSH6, due 2029) and $10 million 10-year at 6.59% (46515DUH3, due 2036)—maintaining $60 million par across six positions as of November 30, 2026.",
+      "treatment": "Cleared public-archive record and SHA-256-verified exhibits hosted at arfilings.org (EXH-2026-0066 through EXH-2026-0071).",
+      "documentType": "Holdings report",
+      "subject": "Funding, purchases and holdings",
+      "dateType": "account-as-of",
+      "dateNote": "Clearwater amortization roll-forward as of November 30, 2026; produced by State Treasury on December 15, 2026."
+    },
+    "treasury_december_supplemental": {
+      "title": "Treasury Nov. 2 wire confirmation, Feb. 2 receipt, ROI reports & sole-approval confirmation",
+      "agency": "State Treasury",
+      "date": "2026-12-17",
+      "receivedDate": "2026-12-17",
+      "locator": "Israel Bond Confirmation.pdf, Entry.pdf, Receipt.pdf (p. 1), ROI Report A_Treasury Gen AGG (214160) (56).xlsx, and Dec. 16–17 Counsel replies.",
+      "originalFile": "ROI Report A_Treasury Gen AGG (214160) (56).xlsx",
+      "recordUrl": "https://arfilings.org/records/treasury-foia-2026-12-16-supplemental-roi-wire/",
+      "summary": "Confirms Bank of America $20 million outgoing wire on November 2, February 2 $5 million maturity entry and $17,013.70 deposit receipt, August–October Treasury General ROI reports (Sept. 4.177% book return / $59.94 million MV+accrued), Sept.–Nov. committee summaries (Treasurer John Thurston not marked present), and General Counsel’s written confirmation that the Oct. 27 email is the sole approval record and no additional prior analyses exist.",
+      "treatment": "Cleared public-archive record and SHA-256-verified exhibits hosted at arfilings.org (EXH-2026-0072 through EXH-2026-0077; wire IDs, operator usernames, and wet signature burn-redacted).",
+      "documentType": "Transaction record",
+      "subject": "Funding, purchases and holdings",
+      "dateType": "document",
+      "dateNote": "Supplemental productions delivered December 16 and December 17, 2026."
     }
   },
   "financialRecords": [
@@ -754,24 +814,28 @@
       "id": "atrs",
       "name": "Arkansas Teacher Retirement System",
       "shortName": "ATRS",
-      "description": "ATRS funded the Reams account on January 2. Reams bought a $9.9 million Israel Bond in February. The December board packet gives a September 30 value for the whole account.",
-      "recordDate": "2026-09-30",
+      "description": "ATRS funded the Reams account with $50 million on January 2 and bought a $9.9 million Israel Bond (46515DSQ6) in February. December 17 records confirm the account reached $50.79 million on November 30 with no second Israel Bond yet—and a $10 million U.S. Treasury ladder rung maturing January 15, 2027.",
+      "recordDate": "2026-11-30",
       "sourceIds": [
         "atrs_completed_funding",
         "atrs_completed_purchase",
         "atrs_july_holdings",
-        "atrs_december_board_packet"
+        "atrs_december_board_packet",
+        "atrs_november_appraisal",
+        "atrs_december_cusips"
       ]
     },
     {
       "id": "treasury",
       "name": "Arkansas State Treasury",
       "shortName": "State Treasury",
-      "description": "The July 31 report lists seven Israel Bonds with $60 million in face value, using the amounts on the May interest notice. The fall maturity proceeds remain unverified.",
-      "recordDate": "2026-07-31",
+      "description": "December 15–17 records confirm all $20 million in October and November maturities settled on schedule—and Treasury immediately reinvested $20 million on November 1–2 into new 3-year (5.67%) and 10-year (6.59%, due 2036) Israel Bonds, keeping holdings at $60 million par across six positions as of November 30.",
+      "recordDate": "2026-11-30",
       "sourceIds": [
         "treasury_july_portfolio",
-        "treasury_may_coupon"
+        "treasury_may_coupon",
+        "treasury_november_reinvestment",
+        "treasury_december_supplemental"
       ]
     },
     {
@@ -938,6 +1002,30 @@
       "sourceIds": [
         "treasury_july_portfolio",
         "treasury_may_coupon"
+      ]
+    },
+    {
+      "id": "treasury_november_reinvestment_event",
+      "date": "2026-11-02",
+      "label": "Treasury reinvests $20 million in new 3-year and 10-year Israel Bonds",
+      "agency": "treasury",
+      "stage": "purchase",
+      "description": "After $20 million matured in October and November, Treasury wired $20 million on November 2 into two new 13th Series bonds (3-year 5.67% due 2029 and 10-year 6.59% due 2036), keeping holdings at $60 million par across six bonds with no pre-trade credit memo produced.",
+      "sourceIds": [
+        "treasury_november_reinvestment",
+        "treasury_december_supplemental"
+      ]
+    },
+    {
+      "id": "atrs_november_observation",
+      "date": "2026-11-30",
+      "label": "ATRS Reams account at $50.79M ahead of Jan. 15, 2027 maturity rung",
+      "agency": "atrs",
+      "stage": "holding",
+      "description": "November 30 appraisal confirms $9.9 million par in Israel Bond 46515DSQ6 (-$237,088 unrealized loss; 19.10% of account), $11,313 in Q1–Q3 Reams fees, and a $10 million U.S. Treasury rung (91282CJT9) maturing January 15, 2027.",
+      "sourceIds": [
+        "atrs_november_appraisal",
+        "atrs_december_cusips"
       ]
     }
   ],

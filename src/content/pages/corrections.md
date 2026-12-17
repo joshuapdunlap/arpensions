@@ -17,11 +17,22 @@ sourceIds:
 - treasury_processing
 - treasury_may_coupon
 - treasury_july_portfolio
+- treasury_november_reinvestment
+- treasury_december_supplemental
 - atrs_december_board_packet
-reviewedAt: '2026-12-15'
-updatedAt: '2026-12-15'
+- atrs_november_appraisal
+- atrs_december_cusips
+reviewedAt: '2026-12-17'
+updatedAt: '2026-12-17'
 ---
 
+
+## December 17, 2026 — ATRS Nov. 30 holdings, unredacted CUSIPs & Treasury $20 million reinvestment
+
+December 15–17 FOIA productions resolved three open items logged on December 15:
+
+- **State Treasury fall maturities & reinvestment:** Records released December 15–17 confirm all **$20 million** due October 1 and November 1 settled on schedule (alongside the February 2 `$5 million` maturity entry and `$17,013.70` deposit receipt)—and that Treasury immediately wired **$20 million** on November 2 into new 3-year (`5.67%`, `46515DSH6`) and 10-year (`6.59%`, `46515DUH3`, due 2036) Israel Bonds, keeping holdings at **$60 million par** across six positions as of November 30. Treasury Counsel confirmed in writing that the October 27 order email is the sole written approval record. [Treasury dossier](/evidence/treasury/) · [Primary records at Arkansas Filings](https://arfilings.org/records/treasury-foia-2026-12-15-maturities-reinvestment/).
+- **ATRS Q3–Q4 Reams statements & unredacted CUSIPs:** December 17 ATRS productions update the `4NZB` Reams account through **November 30, 2026** (`$50,791,427` total market value, `$9.9 million` par `46515DSQ6` unchanged at `-$237,088` unrealized loss, `$3,763` Q3 fee / `$11,313` Q1–Q3 cumulative, and `$10 million` U.S. Treasury `91282CJT9` maturing **January 15, 2027**), confirm no additional Board resolutions exist beyond Resolution 2025-22, and unredact all CUSIPs across the account. [ATRS dossier](/evidence/atrs/) · [Primary records at Arkansas Filings](https://arfilings.org/records/atrs-foia-2026-12-17-reams-q3-q4-cusips/).
 
 ## December 15, 2026 — Treasury purchase confirmed and pension brief updated
 

@@ -12,14 +12,25 @@ sourceIds:
 - atrs_completed_purchase
 - atrs_resolution
 - atrs_december_board_packet
+- atrs_november_appraisal
+- atrs_december_cusips
 - treasury_may_coupon
 - treasury_july_portfolio
-reviewedAt: '2026-12-15'
-updatedAt: '2026-12-15'
+- treasury_november_reinvestment
+- treasury_december_supplemental
+reviewedAt: '2026-12-17'
+updatedAt: '2026-12-17'
 ---
 
 
 Dated developments in the records and the campaign for a public pension investment record.
+
+## December 17, 2026 — ATRS Q3–Q4 statements and Treasury’s $20 million reinvestment
+
+New public records released December 15–17 bring both ATRS and the State Treasury through November 30, 2026:
+
+- **ATRS (`4NZB`):** Reams’s November 30 appraisal shows **$50.79 million** total account value, with the **$9.9 million** Israel Bond (`46515DSQ6`, rated Moody’s `Baa1` / S&P `A`) unchanged at **-$237,088** unrealized loss and **$11,313** in Q1–Q3 management fees. Crucially, the first **$10 million U.S. Treasury ladder rung (`91282CJT9`) matures January 15, 2027**, aligned for ATRS’s next annual Israel Bond purchase window—ten days before the legislature’s retirement-bill filing deadline. [Updated ATRS dossier](/evidence/atrs/).
+- **State Treasury (background comparison):** Treasury confirmed all **$20 million** in October and November maturities settled—and that staff immediately reinvested **$20 million** on November 1–2 into new 3-year (`5.67%`) and 10-year (`6.59%`, due 2036) Israel Bonds, keeping **$60 million** par invested with the October 27 order email confirmed in writing as the sole approval record. [Updated Treasury dossier](/evidence/treasury/).
 
 ## December 15, 2026 — A new one-pager for the January filing deadline
 

@@ -15,9 +15,11 @@ sourceIds:
 - atrs_july_holdings
 - atrs_q2_report
 - atrs_december_board_packet
+- atrs_november_appraisal
+- atrs_december_cusips
 - atrs_resolution
-reviewedAt: '2026-12-15'
-updatedAt: '2026-12-15'
+reviewedAt: '2026-12-17'
+updatedAt: '2026-12-17'
 agency: atrs
 ---
 
@@ -43,13 +45,21 @@ The canceled issuance contributes nothing to completed-purchase totals. The comp
 
 The Israel line retains $9.9 million quantity and cost. Its $9,821,426.67 principal value plus $123,020.38 accrued income produces the reported $9,944,447.05 value. This is an account valuation, not additional bonds purchased. [July spreadsheet, MasterGridXLS rows 7, 9–10 and 12](/documents/records/atrs-july-holdings/).
 
-## What the December board packet adds
+## What December 17 records show through November 30
 
-The December 7 board packet puts the Reams account’s market value at **$50,177,586 on September 30, 2026**. That’s the value of the whole account. The July statement is the latest record we’ve reviewed that lists the individual holdings. [December 7 board packet, p. 131](https://www.artrs.gov/board/documents/CY2026/2026-12-07/BOT_Packet.pdf#page=131).
+On December 17, 2026, ATRS released Q3–Q4 Reams account reports (`4NZB`) and 18 revised secured PDFs unredacting security identifiers (CUSIP, ISIN, and SEDOL). Together with the December 7 board packet, they bring the account record through **November 30, 2026**:
+
+- **Account value and return:** The Reams `4NZB` account stood at **$50,791,427** on November 30, 2026 (**+1.58%** gross since inception on January 1, 2026; Q3 2026 return was **-0.52%** gross, matching the **$50,177,586** State Street valuation reported in the December 7 board packet for September 30).
+- **Israel Bond position unchanged (`46515DSQ6`):** ATRS still held the single **$9.9 million par** 5-year Institutional Jubilee Bond (`4.93%`, due February 1, 2031)—confirmed as the same CUSIP (`46515DSQ6`) purchased by the Arkansas State Treasury in February 2026, while the canceled February 1 order was `46515DSP8`. On November 30, Reams priced `46515DSQ6` at **97.61** (**$9,703,027** market value including accrued interest, **-$237,088** unrealized loss, **19.10%** of the account; rated Moody’s `Baa1` / S&P `A`).
+- **Cumulative management fees:** Reams billed **$3,763** for Q3 2026 (`0.03%` annual fee on `$50,177,586`), bringing Q1–Q3 2026 billed management fees to **$11,313** (`$3,767` Q1 + `$3,783` Q2 + `$3,763` Q3).
+- **Immediate January 15, 2027 ladder deadline:** Reams’s Q3 2026 report reiterates that the U.S. Treasury ladder was timed so maturities align with future annual Israel Bond purchases (capped at **$10 million per calendar year**). The first **$10,000,000 U.S. Treasury rung (`91282CJT9`, `4.000%`) matures on January 15, 2027**—ten days before the General Assembly’s retirement-bill filing deadline.
+- **No additional Board resolutions:** ATRS Executive Director Mark White confirmed in writing on December 17 that ATRS holds no additional responsive resolutions or Authorized Representative designations beyond Resolution 2025-22.
+
+[December 17 ATRS primary record & exhibits at Arkansas Filings](https://arfilings.org/records/atrs-foia-2026-12-17-reams-q3-q4-cusips/) · [December 7 board packet, p. 131](https://www.artrs.gov/board/documents/CY2026/2026-12-07/BOT_Packet.pdf#page=131).
 
 ## What Reams reported
 
-The Q2 manager report describes initial deployment into a U.S. Treasury ladder and selection of the shortest available Jubilee maturity under a stated annual limit. Reams describes Treasury maturities aligned with future Israel Bond purchases and a strategy that would ultimately allow full investment in Israel Bonds, under its stated $10 million annual limit. That is the manager’s stated deployment plan, not evidence that future purchases occurred or that July’s allocation is permanent. Its “allowed” language differs from the earlier guideline's “target” wording; the production does not include a superseding guideline. The manager contract was extended through June 30, 2027. Implementation reporting does not by itself supply an independent pre-decision sovereign-credit recommendation. [Q2 report](/documents/records/atrs-q2-report/) · [Contract extension](/documents/records/atrs-contract-extension/).
+The Q2 and Q3 manager reports describe initial deployment into a four-rung U.S. Treasury ladder (`91282CJT9` due Jan. 15, 2027; `91282CMF5` due Jan. 15, 2028; `91282CJW2` due Jan. 31, 2029; and `91282CGM7` due Feb. 15, 2033, increased to `$11.475 million` par using accumulated cash and the November 1 coupon) and selection of the shortest available Jubilee maturity under a stated $10 million annual limit. That is the manager’s stated deployment plan, not evidence that future purchases occurred or that the allocation is permanent. Its “allowed” language differs from the earlier guideline's “target” wording; the production does not include a superseding guideline. The manager contract was extended through June 30, 2027. Implementation reporting does not by itself supply an independent pre-decision sovereign-credit recommendation. [Q2 report](/documents/records/atrs-q2-report/) · [Q3 report & Nov. 30 appraisal](https://arfilings.org/records/atrs-foia-2026-12-17-reams-q3-q4-cusips/) · [Contract extension](/documents/records/atrs-contract-extension/).
 
 ## The question that remains
 
