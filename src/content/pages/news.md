@@ -25,12 +25,12 @@ updatedAt: '2026-12-17'
 
 Dated developments in the records and the campaign for a public pension investment record.
 
-## December 17, 2026 — ATRS Q3–Q4 statements and zero pre-purchase review records ahead of January 15
+## December 17, 2026 — ATRS Q3–Q4 statements through November 30 ahead of January 15 maturity
 
 New ATRS public records released December 17 bring the Reams `4NZB` pension account through November 30, 2026:
 
 - **Holdings, value, and fees (`4NZB`):** Reams’s November 30 appraisal shows **$50.79 million** total account value (`+1.58%` gross since inception; Q3 `-0.52%`), with the single **$9.9 million** Israel Bond (`46515DSQ6`, rated Moody’s `Baa1` / S&P `A`) unchanged at **-$237,088** unrealized loss and **$11,313** in Q1–Q3 management fees. All security identifiers (CUSIP, ISIN, and SEDOL) are now unredacted.
-- **January 15, 2027 maturity with zero fresh review records:** The first **$10 million U.S. Treasury ladder rung (`91282CJT9`) matures January 15, 2027**, aligned for ATRS’s next annual Israel Bond purchase window—ten days before the legislature’s retirement-bill filing deadline. In a same-day written determination under Ark. Code Ann. § 25-19-105(a)(3)(A), ATRS counsel confirmed that ATRS holds **no** post-September 8 non-Board consultant memos, manager correspondence, staff deployment instructions, or pre-purchase credit/alternatives analyses ahead of that maturity. [Updated ATRS dossier](/evidence/atrs/).
+- **January 15, 2027 U.S. Treasury note maturity (inside ATRS’s Reams account):** Reams’s Q3 report reiterates that the federal U.S. Treasury notes parked inside ATRS’s `4NZB` account were laddered so maturities align with future annual Israel Bond purchases under the $10 million calendar-year cap. The first **$10 million U.S. Treasury note (`91282CJT9`) matures January 15, 2027**—ten days before the legislature’s retirement-bill filing deadline. In a written response under Ark. Code Ann. § 25-19-105(a)(3)(A), ATRS confirmed it holds no post-September 8 non-Board records on 2027 deployment (no new staff instructions, guideline amendments, manager correspondence, or consultant memos as of December 17)—illustrating how a delegated manager account can approach a new calendar-year purchase window without generating a new public review record. [Updated ATRS dossier](/evidence/atrs/).
 
 ## December 15, 2026 — A new one-pager for the January filing deadline
 
