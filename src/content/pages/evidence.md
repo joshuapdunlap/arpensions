@@ -41,7 +41,7 @@ Sources: [APERS custody, p. 1](/documents/records/apers-september-holdings/); [A
 - **February 17, 2026:** ATRS's $9.9 million replacement purchase completed. [Trade row 2](/documents/records/atrs-completed-purchase/).
 - **July 31, 2026:** ATRS reported that security alongside U.S. Treasuries and cash. [July holdings](/documents/records/atrs-july-holdings/).
 - **September 7, 2026:** APERS reported $25 million in two positions. [Custody report](/documents/records/apers-september-holdings/).
-- **November 30, 2026 (released Dec. 17):** ATRS’s Reams account reached **$50.79 million** total market value with the same **$9.9 million** Israel Bond (`46515DSQ6`, `-$237,088` unrealized loss, `$11,313` Q1–Q3 Reams fees)—and a **$10 million** U.S. Treasury ladder rung (`91282CJT9`) maturing **January 15, 2027**. [ATRS dossier](/evidence/atrs/).
+- **November 30, 2026 (released Dec. 17):** ATRS’s Reams account reached **$50.79 million** total market value with the same **$9.9 million** Israel Bond (`46515DSQ6`, `-$237,088` unrealized loss, `$11,313` Q1–Q3 Reams fees)—and a **$10 million** U.S. Treasury ladder rung (`91282CJT9`) maturing **January 15, 2027**, with ATRS counsel confirming in writing under Ark. Code Ann. § 25-19-105(a)(3)(A) that ATRS holds zero post-September 8 non-Board consultant memos, manager correspondence, deployment instructions, or pre-purchase credit/alternatives analyses ahead of that maturity. [ATRS dossier](/evidence/atrs/).
 
 ## What financial analysis exists
 

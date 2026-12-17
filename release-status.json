@@ -5,8 +5,8 @@
   "petitionVerifiedBy": "Codex, acting on Joshua\u00e2\u20ac\u2122s explicit instruction",
   "publicationApproved": true,
   "approvedBy": "Joshua Dunlap, explicit approval to publish December 17, 2026 ATRS and Treasury updates.",
-  "approvedSourceDigest": "b76b3c3fde2a7b638362b81b0b65cca3a94b871dc8fb6ccec4d5f0b3210dc19e",
-  "notes": "Publishes December 15-17 ATRS Q3-Q4 Reams 4NZB records (46515DSQ6, Nov. 30 appraisal, Jan. 15 2027 ladder maturity) and State Treasury  Oct-Nov maturities/reinvestment records linking to verified arfilings.org exhibits.",
+  "approvedSourceDigest": "60a9c9b896fb8c8141b933a024a8b60192a649672cf869aa8390077d466b042f",
+  "notes": "Publishes December 15-17 ATRS Q3-Q4 Reams 4NZB records (46515DSQ6, Nov. 30 appraisal, Jan. 15 2027 ladder maturity, Dec. 17 written Item 3 no-records determination) and State Treasury Oct-Nov maturities/reinvestment records linking to verified arfilings.org exhibits.",
   "lastDeployment": {
     "release": "pension-brief-evidence-2026-12-15",
     "commit": "f6b2a878ab7e83a1e56364d313961526907d9d7c",
