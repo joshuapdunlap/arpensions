@@ -17,9 +17,9 @@
     "release:check": "node scripts/release-check.mjs"
   },
   "dependencies": {
-    "@fontsource-variable/league-spartan": "5.3.0",
-    "@fontsource-variable/mulish": "5.3.0",
-    "@fontsource/ibm-plex-mono": "5.3.0",
+    "@fontsource-variable/league-spartan": "5.3.1",
+    "@fontsource-variable/mulish": "5.3.1",
+    "@fontsource/ibm-plex-mono": "5.3.2",
     "astro": "7.4.13"
   },
   "devDependencies": {
